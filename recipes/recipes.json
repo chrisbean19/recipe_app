@@ -7,20 +7,10 @@
       "url": "https://www.lindsaypleskot.com/creamy-matcha-green-smoothie/"
     },
     "metadata": {
-      "dishTypes": [
-        "smoothie",
-        "beverages"
-      ], 
-      "tags": [
-        "tea",
-        "healthy"
-      ],
-      "cookingMethods": [
-        "blender"
-      ],
-      "mealTypes": [
-        "breakfast"
-      ]
+      "dishTypes": ["smoothie", "beverages"],
+      "tags": ["tea", "healthy"],
+      "cookingMethods": ["blender"],
+      "mealTypes": ["breakfast"]
     },
     "ingredients": [
       "1 cup oat milk",
@@ -44,19 +34,10 @@
       "url": "https://elavegan.com/air-fryer-falafel/"
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "proteins": [
-        "beans"
-      ],
-      "tags": [
-        "healthy"
-      ],
-      "cookingMethods": [
-        "air-fryer",
-        "food-processor"
-      ]
+      "cuisines": ["middle-eastern"],
+      "proteins": ["beans"],
+      "tags": ["healthy"],
+      "cookingMethods": ["air-fryer", "food-processor"]
     },
     "ingredients": [
       "2 cups (400 g) dried chickpeas (not canned or cooked chickpeas)",
@@ -90,20 +71,10 @@
       "url": null
     },
     "metadata": {
-      "dishTypes": [
-        "smoothie",
-        "beverages"
-      ],
-      "tags": [
-        "tea",
-        "healthy"
-      ],
-      "cookingMethods": [
-        "blender"
-      ],
-      "mealTypes": [
-        "breakfast"
-      ]
+      "dishTypes": ["smoothie", "beverages"],
+      "tags": ["tea", "healthy"],
+      "cookingMethods": ["blender"],
+      "mealTypes": ["breakfast"]
     },
     "ingredients": [
       "1 cup oat milk - or plant-based milk of choice",
@@ -135,24 +106,11 @@
       "url": "https://feastandfarm.com/baked-macaroni-cheese/"
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "tags": [
-        "meatless",
-        "comfort-food",
-        "cheesy"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "mealTypes": [
-        "dinner",
-        "side"
-      ]
+      "cuisines": ["american"],
+      "tags": ["meatless", "comfort-food", "cheesy"],
+      "cookingMethods": ["baked"],
+      "dishTypes": ["pasta"],
+      "mealTypes": ["dinner", "side"]
     },
     "ingredients": [
       "16 oz rotini",
@@ -193,15 +151,12 @@
       {
         "type": "ingredient",
         "baseItem": "3 tablespoons butter or margarine",
-        "notes": [
-        ]
+        "notes": []
       },
       {
         "type": "ingredient",
         "baseItem": "1 cup milk not skim",
-        "notes": [
-          "Use heavy cream"
-        ]
+        "notes": ["Use heavy cream"]
       },
       {
         "type": "ingredient",
@@ -218,18 +173,12 @@
       {
         "type": "ingredient",
         "baseItem": "1 cup (8 ounces) smoked gruyere, shredded",
-        "notes": [
-          "Use hickory smoked cheddar",
-          "Use smoked gruyere"
-        ]
+        "notes": ["Use hickory smoked cheddar", "Use smoked gruyere"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 cup (8 ounces) extra sharp cheddar, shredded",
-        "notes": [
-          "Use meunster",
-          "Use sharp cheddar"
-        ]
+        "notes": ["Use meunster", "Use sharp cheddar"]
       },
       {
         "type": "instruction",
@@ -241,9 +190,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Add the milk a little at a time and whisk to remove any lumps and add the seasonings.",
-        "notes": [
-          "Add spices with the salt and pepper"
-        ]
+        "notes": ["Add spices with the salt and pepper"]
       },
       {
         "type": "instruction",
@@ -263,21 +210,10 @@
       "url": "https://mysavorytwist.com/bang-bang-salmon-recipe/"
     },
     "metadata": {
-      "proteins": [
-        "fish",
-        "seafood"
-      ],
-      "tags": [
-        "quick",
-        "healthy"
-      ],
-      "cookingMethods": [
-        "sheet-pan",
-        "air-fryer"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "proteins": ["fish", "seafood"],
+      "tags": ["quick", "healthy"],
+      "cookingMethods": ["sheet-pan", "air-fryer"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "For the salmon:",
@@ -313,9 +249,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Taste and adjust the spice level by adding more sriracha for heat or more honey for sweetness.",
-        "notes": [
-          "needed more sriracha"
-        ]
+        "notes": ["needed more sriracha"]
       }
     ]
   },
@@ -326,20 +260,11 @@
     "source": {
       "url": "https://seonkyounglongest.com/bao-buns/"
     },
-    "tags": [
-      "chinese",
-      "sandwich"
-    ],
+    "tags": ["chinese", "sandwich"],
     "metadata": {
-      "cuisines": [
-        "chinese"
-      ],
-      "cookingMethods": [
-        "steam"
-      ],
-      "dishTypes": [
-        "sandwich"
-      ]
+      "cuisines": ["chinese"],
+      "cookingMethods": ["steam"],
+      "dishTypes": ["sandwich"]
     },
     "ingredients": [
       "1/2 cup warm milk",
@@ -363,9 +288,7 @@
       {
         "type": "instruction",
         "baseStep": "6. Lightly brush or spray oil on one surface of the baos and fold them in half as a half moon shape. Gently press each bao with a roller and place on a parchment paper or coffee filter lined steamer. Cover with a lid and let it rest for additional 30 minutes.",
-        "notes": [
-          "Try freezing at this point"
-        ]
+        "notes": ["Try freezing at this point"]
       }
     ]
   },
@@ -377,19 +300,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "tags": [
-        "cheesy",
-        "meatless"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "proteins": [
-        "cheese"
-      ]
+      "cuisines": ["italian"],
+      "tags": ["cheesy", "meatless"],
+      "mealTypes": ["side"],
+      "proteins": ["cheese"]
     },
     "ingredients": [
       "32 ounces chicken stock, vegetable broth, or other stock",
@@ -419,16 +333,9 @@
       "url": "https://www.daringgourmet.com/stollen-german-christmas-bread/comment-page-5/"
     },
     "metadata": {
-      "cuisines": [
-        "german"
-      ],
-      "dishTypes": [
-        "sweet",
-        "bread"
-      ],
-      "tags": [
-        "holiday"
-      ]
+      "cuisines": ["german"],
+      "dishTypes": ["sweet", "bread"],
+      "tags": ["holiday"]
     },
     "ingredients": [
       "For the Dough:",
@@ -470,44 +377,32 @@
       {
         "type": "ingredient",
         "baseItem": "1 cup lukewarm whole milk",
-        "notes": [
-          "1/2 cup lukewarm milk"
-        ]
+        "notes": ["1/2 cup lukewarm milk"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 teaspoons active dry yeast",
-        "notes": [
-          "1 1/2 teaspoons active dry yeast"
-        ]
+        "notes": ["1 1/2 teaspoons active dry yeast"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 cup granulated sugar",
-        "notes": [
-          "1/4 cup granulated sugar"
-        ]
+        "notes": ["1/4 cup granulated sugar"]
       },
       {
         "type": "ingredient",
         "baseItem": "4 cups all-purpose flour ***NOTE: Amount will vary depending on how much liquid is in your fruit/nut mixture. Be sure to drain any excess liquid. Add more flour as needed if dough is too wet.",
-        "notes": [
-          "2 cups all-purpose flour"
-        ]
+        "notes": ["2 cups all-purpose flour"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 large egg",
-        "notes": [
-          "1/2 large egg"
-        ]
+        "notes": ["1/2 large egg"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 large egg yolks",
-        "notes": [
-          "1 large egg yolk"
-        ]
+        "notes": ["1 large egg yolk"]
       },
       {
         "type": "ingredient",
@@ -519,93 +414,67 @@
       {
         "type": "ingredient",
         "baseItem": "2 teaspoons quality pure vanilla extract",
-        "notes": [
-          "1 teaspoon vanilla extract"
-        ]
+        "notes": ["1 teaspoon vanilla extract"]
       },
       {
         "type": "ingredient",
         "baseItem": "zest of one lemon",
-        "notes": [
-          "zest of 1/2 lemon"
-        ]
+        "notes": ["zest of 1/2 lemon"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon salt",
-        "notes": [
-          "1/2 teaspooon salt"
-        ]
+        "notes": ["1/2 teaspooon salt"]
       },
       {
         "type": "ingredient",
         "baseItem": "3/4 teaspoon ground cardamom",
-        "notes": [
-          "1/2 teaspoon cardamom"
-        ]
+        "notes": ["1/2 teaspoon cardamom"]
       },
       {
         "type": "ingredient",
         "baseItem": "3/4 teaspoon ground mace (recommended but can substitute nutmeg)",
-        "notes": [
-          "1/2 teaspoon ground mace (or nutmeg)"
-        ]
+        "notes": ["1/2 teaspoon ground mace (or nutmeg)"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 teaspoon ground cinnamon",
-        "notes": [
-          "1/4 teaspoon ground cinnamon"
-        ]
+        "notes": ["1/4 teaspoon ground cinnamon"]
       },
       {
         "type": "ingredient",
         "baseItem": "8 ounces Marzipan/Almond Paste, homemade or storebought",
-        "notes": [
-          "4 ounces Marzipan"
-        ]
+        "notes": ["4 ounces Marzipan"]
       },
       {
         "type": "ingredient",
         "baseItem": "9 ounces dried fruit",
-        "notes": [
-          "4 1/2 ounces dried fruit"
-        ]
+        "notes": ["4 1/2 ounces dried fruit"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 ounces candied lemon peel , finely diced",
-        "notes": [
-          "3 ounces candied citrus peel"
-        ]
+        "notes": ["3 ounces candied citrus peel"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 ounces blanched slivered or sliced almonds , finely chopped",
-        "notes": [
-          "1 1/2 ounces almonds"
-        ]
+        "notes": ["1 1/2 ounces almonds"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/3 cup quality dark rum",
-        "notes": [
-          "1/6 cup rum"
-        ]
+        "notes": ["1/6 cup rum"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 stick unsalted butter , melted",
-        "notes": [
-          "1/2 stick unsalted butter, melted"
-        ]
+        "notes": ["1/2 stick unsalted butter, melted"]
       },
       {
         "type": "ingredient",
         "baseItem": "powdered sugar for generous dusting",
-        "notes": [
-          "powdered sugar for dusting"
-        ]
+        "notes": ["powdered sugar for dusting"]
       }
     ]
   },
@@ -617,26 +486,12 @@
       "url": "https://www.tasteofhome.com/recipes/best-lasagna/"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "tags": [
-        "cheesy",
-        "comfort-food"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "proteins": [
-        "pork",
-        "beef"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["pasta"],
+      "tags": ["cheesy", "comfort-food"],
+      "cookingMethods": ["baked"],
+      "proteins": ["pork", "beef"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "9 lasagna noodles",
@@ -669,30 +524,22 @@
       {
         "type": "ingredient",
         "baseItem": "1-1/4 pounds bulk Italian sausage",
-        "notes": [
-          "I used 1 pound, hot Italian sausage for a little spice"
-        ]
+        "notes": ["I used 1 pound, hot Italian sausage for a little spice"]
       },
       {
         "type": "ingredient",
         "baseItem": "3/4 pound ground beef",
-        "notes": [
-          "I used 1 pound"
-        ]
+        "notes": ["I used 1 pound"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 to 3 tablespoons sugar",
-        "notes": [
-          "This is too much for us, use 1 tablespoon next time"
-        ]
+        "notes": ["This is too much for us, use 1 tablespoon next time"]
       },
       {
         "type": "ingredient",
         "baseItem": "3/4 cup grated Parmesan cheese",
-        "notes": [
-          "Use more next time"
-        ]
+        "notes": ["Use more next time"]
       },
       {
         "type": "instruction",
@@ -718,9 +565,7 @@
       "url": "https://www.daringgourmet.com/how-to-make-marzipan-almond-paste/"
     },
     "metadata": {
-      "dishTypes": [
-        "sweet"
-      ]
+      "dishTypes": ["sweet"]
     },
     "ingredients": [
       "1 1/2 cups very finely ground blanched almond flour/meal",
@@ -745,23 +590,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "dishTypes": [
-        "tacos"
-      ],
-      "tags": [
-        "meatless",
-        "quick"
-      ],
-      "proteins": [
-        "beans"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ]
+      "cuisines": ["mexican"],
+      "dishTypes": ["tacos"],
+      "tags": ["meatless", "quick"],
+      "proteins": ["beans"],
+      "mealTypes": ["dinner", "lunch"]
     },
     "ingredients": [
       "1 tablespoon olive oil",
@@ -792,19 +625,10 @@
       "url": "https://ohthatsgood.com/blackberry-syrup-recipe-for-pancakes/#recipe"
     },
     "metadata": {
-      "dishTypes": [
-        "beverages",
-        "sweet"
-      ],
-      "mealTypes": [
-        "condiment"
-      ]
+      "dishTypes": ["beverages", "sweet"],
+      "mealTypes": ["condiment"]
     },
-    "ingredients": [
-      "1 pint blackberries",
-      "1/2 cup sugar",
-      "1/2 lemon"
-    ],
+    "ingredients": ["1 pint blackberries", "1/2 cup sugar", "1/2 lemon"],
     "instructions": [
       "1. Using a small sharp knife, cut out the pulp and seeds from the lemons. Use this part of the lemon, not the peel. Discard the peel or use for something else.",
       "2. Add the blackberries, lemons and sugar to the Instant Pot. (If not using an Instant Pot, use a large, heavy bottomed pot with lid)",
@@ -828,19 +652,10 @@
       "url": "https://damndelicious.net/2019/01/13/butter-cauliflower-bowls/"
     },
     "metadata": {
-      "cuisines": [
-        "indian"
-      ],
-      "dishTypes": [
-        "curry",
-        "vegetable"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["indian"],
+      "dishTypes": ["curry", "vegetable"],
+      "tags": ["meatless"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "ROASTED CAULIFLOWER:",
@@ -875,31 +690,22 @@
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon chili powder",
-        "notes": [
-          "1/2 teaspoon cayenne instead",
-          "1/4 teaspoon cayenne"
-        ]
+        "notes": ["1/2 teaspoon cayenne instead", "1/4 teaspoon cayenne"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon ground cumin",
-        "notes": [
-          "also added turmeric and coriander, 1/2 tsp each"
-        ]
+        "notes": ["also added turmeric and coriander, 1/2 tsp each"]
       },
       {
         "type": "ingredient",
         "baseItem": "15 ounces tomato sauce",
-        "notes": [
-          "used tomato paste for the first part"
-        ]
+        "notes": ["used tomato paste for the first part"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 cups vegetable broth",
-        "notes": [
-          "used chicken broth"
-        ]
+        "notes": ["used chicken broth"]
       },
       {
         "type": "ingredient",
@@ -912,9 +718,7 @@
       {
         "type": "instruction",
         "baseStep": "4. Stir in garam masala, chili powder, cumin, and about one ounce of the tomato sauce. Stir and cook until the sauce thickens a bit.",
-        "notes": [
-          "About 2 tablespoons tomato paste"
-        ]
+        "notes": ["About 2 tablespoons tomato paste"]
       }
     ]
   },
@@ -926,9 +730,7 @@
       "url": "https://www.daringgourmet.com/how-to-make-candied-orange-and-lemon-peel/"
     },
     "metadata": {
-      "dishTypes": [
-        "sweet"
-      ]
+      "dishTypes": ["sweet"]
     },
     "ingredients": [
       "3 Valencia or Navel oranges and 4 lemons (can also use the equivalent of grapefruits, Meyer lemons and limes, or any citrus of your choice, thoroughly washed and scrubbed (as citrus is highly sprayed, I recommend using organic)",
@@ -957,16 +759,9 @@
       "url": "https://www.lemonsforlulu.com/rum-punch-recipe/"
     },
     "metadata": {
-      "cuisines": [
-        "caribbean"
-      ],
-      "dishTypes": [
-        "beverages",
-        "sweet"
-      ],
-      "tags": [
-        "alcohol"
-      ]
+      "cuisines": ["caribbean"],
+      "dishTypes": ["beverages", "sweet"],
+      "tags": ["alcohol"]
     },
     "ingredients": [
       "1 cup of orange juice",
@@ -989,18 +784,10 @@
       "url": "https://www.recipetineats.com/pork-carnitas-mexican-slow-cooker-pulled-pork/"
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "proteins": [
-        "pork"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["mexican"],
+      "cookingMethods": ["crockpot"],
+      "proteins": ["pork"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "2 kg / 4 lb pork shoulder (pork butt) , skinless, boneless (5lb/2.5kg bone in)",
@@ -1038,16 +825,9 @@
       "url": "https://sunbasket.com/recipe/socal-fish-tacos-with-zesty-lime-yogurt-and-carrot-cabbage-slaw"
     },
     "metadata": {
-      "dishTypes": [
-        "vegetable"
-      ],
-      "tags": [
-        "quick",
-        "healthy"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["vegetable"],
+      "tags": ["quick", "healthy"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "1/4 cup carrot, peeled and grated",
@@ -1069,12 +849,8 @@
       "url": "https://minimalistbaker.com/how-to-make-cauliflower-rice/#wprm-recipe-container-35505"
     },
     "metadata": {
-      "dishTypes": [
-        "vegetable"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["vegetable"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "1/2 head of cauliflower",
@@ -1095,18 +871,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "proteins": ["chicken"],
+      "tags": ["cheesy"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "4 chicken breasts",
@@ -1136,9 +904,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Heat two large oven-proof skillets over medium heat and add 2 to 3 tablespoons of olive oil. Once the oil is hot, add the roulades and sear them on all sides until they're browned. Transfer the pans into the preheated oven and bake the roulades until they are cooked throughout and reach an internal temperature of 165ºF.",
-        "notes": [
-          "Took about 15-20 minutes in the oven."
-        ]
+        "notes": ["Took about 15-20 minutes in the oven."]
       }
     ]
   },
@@ -1150,23 +916,11 @@
       "url": "https://www.allrecipes.com/recipe/236988/chef-johns-irish-pork-stew/"
     },
     "metadata": {
-      "cuisines": [
-        "irish"
-      ],
-      "dishTypes": [
-        "soup",
-        "stew"
-      ],
-      "tags": [
-        "alcohol",
-        "holiday"
-      ],
-      "proteins": [
-        "pork"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["irish"],
+      "dishTypes": ["soup", "stew"],
+      "tags": ["alcohol", "holiday"],
+      "proteins": ["pork"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 (2 1/2 pound) boneless pork shoulder, cut into 2-inch cubes",
@@ -1202,9 +956,7 @@
       {
         "type": "ingredient",
         "baseItem": "¾ teaspoon caraway seed",
-        "notes": [
-          "Substitute cumin (since I don't have caraway seed)"
-        ]
+        "notes": ["Substitute cumin (since I don't have caraway seed)"]
       },
       {
         "type": "instruction",
@@ -1223,24 +975,12 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "cookingMethods": [
-        "deep-fried"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["pasta"],
+      "tags": ["cheesy"],
+      "cookingMethods": ["deep-fried"],
+      "proteins": ["chicken"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "3/4 pound boneless skinless chicken thighs",
@@ -1289,25 +1029,12 @@
       "url": "https://www.themagicalslowcooker.com/chicken-philly-cheese-steaks/"
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "dishTypes": [
-        "sandwich"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "chicken"
-      ]
+      "cuisines": ["american"],
+      "dishTypes": ["sandwich"],
+      "cookingMethods": ["crockpot"],
+      "tags": ["cheesy"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["chicken"]
     },
     "ingredients": [
       "2 lbs. boneless skinless chicken breasts",
@@ -1337,9 +1064,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon paprika",
-        "notes": [
-          "I also added a little smoked paprika, like 1/4 teaspoon"
-        ]
+        "notes": ["I also added a little smoked paprika, like 1/4 teaspoon"]
       },
       {
         "type": "instruction",
@@ -1358,18 +1083,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "indian"
-      ],
-      "dishTypes": [
-        "curry"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["indian"],
+      "dishTypes": ["curry"],
+      "proteins": ["chicken"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "MARINADE:",
@@ -1413,9 +1130,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 tablespoon minced/grated ginger",
-        "notes": [
-          "1/2 tablespoon ground ginger works instead"
-        ]
+        "notes": ["1/2 tablespoon ground ginger works instead"]
       },
       {
         "type": "ingredient",
@@ -1455,24 +1170,12 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "thai"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "cookingMethods": [
-        "sheet-pan"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "seafood"
-      ]
+      "cuisines": ["thai"],
+      "dishTypes": ["pasta"],
+      "tags": ["quick"],
+      "cookingMethods": ["sheet-pan"],
+      "mealTypes": ["dinner"],
+      "proteins": ["seafood"]
     },
     "ingredients": [
       "2 1/2 tablespoons soy sauce",
@@ -1506,15 +1209,9 @@
       "url": "https://www.reddit.com/r/easyrecipes/comments/pbs38c/ground_turkey_and_broccoli_stir_fry_easy_take_on/"
     },
     "metadata": {
-      "cuisines": [
-        "chinese"
-      ],
-      "proteins": [
-        "ground-turkey"
-      ],
-      "tags": [
-        "quick"
-      ]
+      "cuisines": ["chinese"],
+      "proteins": ["ground-turkey"],
+      "tags": ["quick"]
     },
     "ingredients": [
       "1/4 cup soy sauce",
@@ -1547,15 +1244,9 @@
       "url": "https://www.theoliveblogger.com/chocolate-caramel-turtle-fudge-recipe/"
     },
     "metadata": {
-      "dishTypes": [
-        "sweet"
-      ],
-      "tags": [
-        "chocolate"
-      ],
-      "mealTypes": [
-        "dessert"
-      ]
+      "dishTypes": ["sweet"],
+      "tags": ["chocolate"],
+      "mealTypes": ["dessert"]
     },
     "ingredients": [
       "1 can Sweetened Condensed Milk",
@@ -1583,22 +1274,11 @@
       "url": "https://mylifecookbook.com/coconut-basil-shrimp-spaghetti-squash-low-carb-gluten-free/#mv-creation-146-jtr"
     },
     "metadata": {
-      "cuisines": [
-        "thai"
-      ],
-      "dishTypes": [
-        "curry",
-        "pasta"
-      ],
-      "tags": [ 
-        "healthy"
-      ],
-      "proteins": [
-        "seafood"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["thai"],
+      "dishTypes": ["curry", "pasta"],
+      "tags": ["healthy"],
+      "proteins": ["seafood"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "Squash:",
@@ -1639,19 +1319,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "chinese"
-      ],
-      "tags": [
-        "cheesy",
-        "comfort-food"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "proteins": [
-        "seafood"
-      ]
+      "cuisines": ["chinese"],
+      "tags": ["cheesy", "comfort-food"],
+      "mealTypes": ["side"],
+      "proteins": ["seafood"]
     },
     "ingredients": [
       "8 ounces lump crab meat",
@@ -1678,30 +1349,22 @@
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon soy sauce",
-        "notes": [
-          "Less soy sauce"
-        ]
+        "notes": ["Less soy sauce"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 teaspoon worchestershire sauce",
-        "notes": [
-          "Skip worchestershire sauce (maybe add it back next time)"
-        ]
+        "notes": ["Skip worchestershire sauce (maybe add it back next time)"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 teaspoon sugar",
-        "notes": [
-          "Increase to 1 teaspoon sugar next time"
-        ]
+        "notes": ["Increase to 1 teaspoon sugar next time"]
       },
       {
         "type": "ingredient",
         "baseItem": "zest of 1/2 lemon",
-        "notes": [
-          "I used zest of the whole lemon"
-        ]
+        "notes": ["I used zest of the whole lemon"]
       },
       {
         "type": "ingredient",
@@ -1713,9 +1376,7 @@
       {
         "type": "instruction",
         "baseStep": "3. Add the scallions, lemon zest, sugar and salt to the softened cream cheese. Using clean hands, gently flake the crab meat into a separate bowl; pick out any shell fragments. Using a silicone spatula, mix the shredded crab into the cream cheese mixture until evenly incorporated.",
-        "notes": [
-          "Preheat oven to 425 F."
-        ]
+        "notes": ["Preheat oven to 425 F."]
       },
       {
         "type": "instruction",
@@ -1727,9 +1388,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Place a wrapper on a flat surface, rotated in a diamond position. Spoon 2 to 3 teaspoons of the filling into its center, using another small spoon to assist scraping it off the teaspoon. Dip your index finger into the water, then use it to moisten the entire edge of the wrapper. To make a simple rangoon, fold the wrapper into a triangle by pulling one corner to its opposite corner, pressing out any air and sealing the wonton shut. To make a star-shaped rangoon, lift the left and right corners underneath between your index fingers and thumbs, and lift them up toward the center, pinching your index fingers and thumbs along the seams to fold each tip as you do it, so that a four-pointed star shape forms. Squeeze out any air, then seal the wrapper along the other two tips so the filling is entirely encased.",
-        "notes": [
-          "Do not freeze next time for baking method"
-        ]
+        "notes": ["Do not freeze next time for baking method"]
       },
       {
         "type": "instruction",
@@ -1748,15 +1407,9 @@
       "url": "https://lilluna.com/creamed-corn/#wprm-recipe-container-96534"
     },
     "metadata": {
-      "dishTypes": [
-        "vegetable"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["vegetable"],
+      "tags": ["cheesy"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "½ cup whole milk",
@@ -1781,9 +1434,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 tablespoon sugar",
-        "notes": [
-          "Mom used less sugar"
-        ]
+        "notes": ["Mom used less sugar"]
       }
     ]
   },
@@ -1795,18 +1446,10 @@
       "url": "https://www.threelittlechickpeas.com/potato-curry/"
     },
     "metadata": {
-      "cuisines": [
-        "indian"
-      ],
-      "dishTypes": [
-        "curry"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["indian"],
+      "dishTypes": ["curry"],
+      "tags": ["meatless"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 onion, diced",
@@ -1844,16 +1487,12 @@
       {
         "type": "ingredient",
         "baseItem": "½ teaspoon ground ginger",
-        "notes": [
-          "I used 1 tablespoon fresh ginger instead"
-        ]
+        "notes": ["I used 1 tablespoon fresh ginger instead"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 can (14 ounces) crushed tomatoes",
-        "notes": [
-          "I subbed tomato sauce"
-        ]
+        "notes": ["I subbed tomato sauce"]
       },
       {
         "type": "ingredient",
@@ -1865,23 +1504,17 @@
       {
         "type": "ingredient",
         "baseItem": "2 cups frozen peas",
-        "notes": [
-          "I skipped the peas and didn't sub anything"
-        ]
+        "notes": ["I skipped the peas and didn't sub anything"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 cups fresh spinach",
-        "notes": [
-          "I probably did a little less and it was fine"
-        ]
+        "notes": ["I probably did a little less and it was fine"]
       },
       {
         "type": "instruction",
         "baseStep": "2. Sauté the onions with a pinch of salt in a large pot until they are translucent and starting to brown. For oil-free cooking, add a few tablespoons of water or vegetable broth as needed so the onions don't stick to the bottom of the pot. Otherwise use a neutral-tasting oil.",
-        "notes": [
-          "I used about 1 tablespoon of coconut oil to saute"
-        ]
+        "notes": ["I used about 1 tablespoon of coconut oil to saute"]
       },
       {
         "type": "instruction",
@@ -1914,15 +1547,9 @@
       "url": "https://feelgoodfoodie.net/recipe/creamy-roasted-red-pepper-pasta/"
     },
     "metadata": {
-      "dishTypes": [
-        "pasta"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "dishTypes": ["pasta"],
+      "tags": ["meatless"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 onion quartered",
@@ -1952,9 +1579,7 @@
       {
         "type": "ingredient",
         "baseItem": "Salt to taste",
-        "notes": [
-          "I added fresh ground black pepper and oregano too"
-        ]
+        "notes": ["I added fresh ground black pepper and oregano too"]
       },
       {
         "type": "ingredient",
@@ -1966,16 +1591,12 @@
       {
         "type": "ingredient",
         "baseItem": "1 15 ounces jar roasted red peppers drained",
-        "notes": [
-          "Three large red bell peppers"
-        ]
+        "notes": ["Three large red bell peppers"]
       },
       {
         "type": "ingredient",
         "baseItem": "½ cup milk of choice",
-        "notes": [
-          "Lactose free milk"
-        ]
+        "notes": ["Lactose free milk"]
       },
       {
         "type": "ingredient",
@@ -1994,9 +1615,7 @@
       {
         "type": "instruction",
         "baseStep": "4. Transfer the sauce on top of the cooked pasta and toss to combine. Add as much of the pasta water as needed for your desired consistency. Serve immediately with fresh torn basil.",
-        "notes": [
-          "This was very good with garlic bread"
-        ]
+        "notes": ["This was very good with garlic bread"]
       }
     ]
   },
@@ -2008,19 +1627,10 @@
       "url": null
     },
     "metadata": {
-      "dishTypes": [
-        "soup"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "pork"
-      ]
+      "dishTypes": ["soup"],
+      "cookingMethods": ["crockpot"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["pork"]
     },
     "ingredients": [
       "3 large potatoes, peeled and chopped",
@@ -2056,15 +1666,9 @@
       "url": null
     },
     "metadata": {
-      "dishTypes": [
-        "vegetable"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["vegetable"],
+      "tags": ["quick"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "1 long English cucumber, sliced",
@@ -2089,25 +1693,12 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "dishTypes": [
-        "soup"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "proteins": [
-        "meat-substitute",
-        "pork"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["american"],
+      "dishTypes": ["soup"],
+      "tags": ["meatless"],
+      "cookingMethods": ["crockpot"],
+      "proteins": ["meat-substitute", "pork"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 yellow onion chopped",
@@ -2140,16 +1731,12 @@
       {
         "type": "ingredient",
         "baseItem": "1 cup finely chopped dill pickles",
-        "notes": [
-          "Mike did not like the pickles, can I find a substitute?"
-        ]
+        "notes": ["Mike did not like the pickles, can I find a substitute?"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 large red potatoes skins on, cut in 1/2 inch dice",
-        "notes": [
-          "I used russet potatoes, peeled and cut in 1/2 inch dice"
-        ]
+        "notes": ["I used russet potatoes, peeled and cut in 1/2 inch dice"]
       },
       {
         "type": "ingredient",
@@ -2175,22 +1762,11 @@
       "url": "https://ohsweetbasil.com/southern-fried-chicken-2/"
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "tags": [
-        "comfort-food"
-      ],
-      "cookingMethods": [
-        "deep-fried"
-      ],
-      "mealTypes": [
-        "lunch",
-        "dinner"
-      ]
+      "cuisines": ["american"],
+      "proteins": ["chicken"],
+      "tags": ["comfort-food"],
+      "cookingMethods": ["deep-fried"],
+      "mealTypes": ["lunch", "dinner"]
     },
     "ingredients": [
       "2 boneless skinless chicken breasts, sliced in half lengthwise to make four thin slices of chicken",
@@ -2228,22 +1804,11 @@
       "url": "https://hostthetoast.com/easy-chickpea-curry/#tasty-recipes-14178-jump-target"
     },
     "metadata": {
-      "cuisines": [
-        "indian"
-      ],
-      "dishTypes": [
-        "curry"
-      ],
-      "tags": [
-        "quick",
-        "meatless"
-      ],
-      "proteins": [
-        "beans"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["indian"],
+      "dishTypes": ["curry"],
+      "tags": ["quick", "meatless"],
+      "proteins": ["beans"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "2 tablespoons vegetable oil or coconut oil",
@@ -2269,16 +1834,12 @@
       {
         "type": "ingredient",
         "baseItem": "1 medium onion, sliced",
-        "notes": [
-          "I did 1/2 onion chopped"
-        ]
+        "notes": ["I did 1/2 onion chopped"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 cloves garlic, minced",
-        "notes": [
-          "I added 1 tablespoon grated ginger"
-        ]
+        "notes": ["I added 1 tablespoon grated ginger"]
       },
       {
         "type": "ingredient",
@@ -2297,9 +1858,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 (15 ounce) can crushed tomatoes",
-        "notes": [
-          "I used diced tomatoes"
-        ]
+        "notes": ["I used diced tomatoes"]
       },
       {
         "type": "ingredient",
@@ -2346,16 +1905,9 @@
       "url": null
     },
     "metadata": {
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ]
+      "cookingMethods": ["crockpot"],
+      "proteins": ["chicken"],
+      "mealTypes": ["dinner", "lunch"]
     },
     "ingredients": [
       "3 pounds chicken breasts (about 4 large)",
@@ -2381,21 +1933,11 @@
       "url": "https://www.inspiredtaste.net/15938/easy-and-smooth-hummus-recipe/#itr-recipe-15938"
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "cookingMethods": [
-        "food-processor"
-      ],
-      "proteins": [
-        "beans"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "cuisines": ["middle-eastern"],
+      "tags": ["quick"],
+      "cookingMethods": ["food-processor"],
+      "proteins": ["beans"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "1 (15-ounce) can chickpeas or 1 ½ cups (250 grams) cooked chickpeas",
@@ -2425,9 +1967,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 small garlic clove, minced",
-        "notes": [
-          "I used about 1 tablespoon minced garlic (3 cloves)"
-        ]
+        "notes": ["I used about 1 tablespoon minced garlic (3 cloves)"]
       },
       {
         "type": "ingredient",
@@ -2439,9 +1979,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/2 teaspoon ground cumin",
-        "notes": [
-          "I used only about 1/4 teaspoon of cumin"
-        ]
+        "notes": ["I used only about 1/4 teaspoon of cumin"]
       },
       {
         "type": "instruction",
@@ -2453,9 +1991,7 @@
       {
         "type": "instruction",
         "baseStep": "3. Most likely the hummus will be too thick or still have tiny bits of chickpea. To fix this, with the food processor turned on, slowly add 2 to 3 tablespoons of water until you reach the perfect consistency.",
-        "notes": [
-          "I used the aquafaba"
-        ]
+        "notes": ["I used the aquafaba"]
       }
     ]
   },
@@ -2467,15 +2003,9 @@
       "url": "https://www.spendwithpennies.com/simple-herb-oven-roasted-potatoes/"
     },
     "metadata": {
-      "dishTypes": [
-        "vegetable"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["vegetable"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "1 lb. potatoes (about 2 russet potatoes)",
@@ -2504,21 +2034,11 @@
       "url": "https://www.staysnatched.com/shrimp-parmesan/#wprm-recipe-container-39158"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "proteins": [
-        "seafood"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "cookingMethods": [
-        "air-fryer"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "proteins": ["seafood"],
+      "tags": ["cheesy"],
+      "cookingMethods": ["air-fryer"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1/2 pound raw shrimp peeled, deveined, and tail off",
@@ -2552,18 +2072,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "proteins": [
-        "turkey-sausage"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["pasta"],
+      "proteins": ["turkey-sausage"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 tbsp. olive oil",
@@ -2590,20 +2102,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "dishTypes": [
-        "tacos"
-      ],
-      "proteins": [
-        "fish",
-        "seafood"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ]
+      "cuisines": ["mexican"],
+      "dishTypes": ["tacos"],
+      "proteins": ["fish", "seafood"],
+      "mealTypes": ["dinner", "lunch"]
     },
     "ingredients": [
       "1/2 lb tilapia",
@@ -2633,19 +2135,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern",
-        "indian"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "dishTypes": [
-        "bread"
-      ],
-      "tags": [
-        "quick"
-      ]
+      "cuisines": ["middle-eastern", "indian"],
+      "mealTypes": ["side"],
+      "dishTypes": ["bread"],
+      "tags": ["quick"]
     },
     "ingredients": [
       "1 cup full-fat plain yogurt",
@@ -2671,9 +2164,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Heat a large skillet over medium heat. While the skillet is heating melt together the butter, minced garlic, and salt in the microwave for about 30 seconds.",
-        "notes": [
-          "Melt the butter, then add salt and garlic"
-        ]
+        "notes": ["Melt the butter, then add salt and garlic"]
       }
     ]
   },
@@ -2685,21 +2176,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "cookingMethods": [
-        "food-processor"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "mealTypes": [
-        "condiment"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["pasta"],
+      "cookingMethods": ["food-processor"],
+      "tags": ["cheesy"],
+      "mealTypes": ["condiment"]
     },
     "ingredients": [
       "2 cups packed basil leaves, washed and throughly dried (can substitute half with baby spinach)",
@@ -2726,23 +2207,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "american",
-        "southern"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "tags": [
-        "leftovers"
-      ],
-      "dishTypes": [
-        "sandwich"
-      ],
-      "mealTypes": [
-        "lunch",
-        "dinner"
-      ]
+      "cuisines": ["american", "southern"],
+      "proteins": ["chicken"],
+      "tags": ["leftovers"],
+      "dishTypes": ["sandwich"],
+      "mealTypes": ["lunch", "dinner"]
     },
     "ingredients": [
       "4 fried chicken breasts, cooled (use Double Dipped Crispy Fried Chicken)",
@@ -2768,26 +2237,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "chinese"
-      ],
-      "tags": [
-        "meatless",
-        "leftovers",
-        "comfort-food"
-      ],
-      "cookingMethods": [
-        "wok"
-      ],
-      "proteins": [
-        "egg",
-        "seafood",
-        "pork"
-      ],
-      "mealTypes": [
-        "lunch",
-        "dinner"
-      ]
+      "cuisines": ["chinese"],
+      "tags": ["meatless", "leftovers", "comfort-food"],
+      "cookingMethods": ["wok"],
+      "proteins": ["egg", "seafood", "pork"],
+      "mealTypes": ["lunch", "dinner"]
     },
     "ingredients": [
       "3 tablespoons butter, divided",
@@ -2818,23 +2272,17 @@
       {
         "type": "ingredient",
         "baseItem": "3 tablespoons butter, divided",
-        "notes": [
-          "Add 1 tablespoon chili garlic oil"
-        ]
+        "notes": ["Add 1 tablespoon chili garlic oil"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 small white onion, diced",
-        "notes": [
-          "About 3/4 cup (1 crown) broccoli, cut into florets"
-        ]
+        "notes": ["About 3/4 cup (1 crown) broccoli, cut into florets"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 cup frozen corn",
-        "notes": [
-          "1/2 green and 1/2 red bell pepper"
-        ]
+        "notes": ["1/2 green and 1/2 red bell pepper"]
       },
       {
         "type": "ingredient",
@@ -2860,18 +2308,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "bread"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["bread"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "Loaf of Italian bread",
@@ -2898,19 +2338,10 @@
       "url": null
     },
     "metadata": {
-      "tags": [
-        "quick"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "tags": ["quick"],
+      "cookingMethods": ["baked"],
+      "proteins": ["seafood", "fish"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "2 wild salmon filets (6-8oz each)",
@@ -2933,57 +2364,47 @@
       {
         "type": "ingredient",
         "baseItem": "2 wild salmon filets (6-8oz each)",
-        "notes": [
-          "I used skin on"
-        ]
+        "notes": ["I used skin on"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 tbs lemon zest",
-        "notes": [
-          "I skipped this"
-        ]
+        "notes": ["I skipped this"]
       },
       {
         "type": "ingredient",
         "baseItem": "4 slices lemon",
-        "notes": [
-          "I skipped this"
-        ]
+        "notes": ["I skipped this"]
       },
       {
         "type": "instruction",
         "baseStep": "1. Preheat oven to 375 degrees.",
-        "notes": [
-          "1. Preheat oven to 375 degrees."
-        ]
+        "notes": ["Preheat oven to 375 degrees."]
       },
       {
         "type": "instruction",
         "baseStep": "2. Meanwhile, mix olive oil into a paste with garlic, dill, lemon zest, sea salt and pepper.",
-        "notes": [
-          "2. Mix olive oil, garlic, dill, salt and pepper into a paste."
-        ]
+        "notes": ["Mix olive oil, garlic, dill, salt and pepper into a paste."]
       },
       {
         "type": "instruction",
         "baseStep": "3. Spread paste evenly on top of each salmon filet.",
         "notes": [
-          "3. Coat salmon on all sides lightly with olive oil, then sprinkle with salt and pepper."
+          "Coat salmon on all sides lightly with olive oil, then sprinkle with salt and pepper."
         ]
       },
       {
         "type": "instruction",
         "baseStep": "4. Place filets in a baking dish and top with lemon slices.",
         "notes": [
-          "4. Heat cast iron skillet over medium high heat. Place salmon in skillet skin side up and cook for 3 minutes."
+          "Heat cast iron skillet over medium high heat. Place salmon in skillet skin side up and cook for 3 minutes."
         ]
       },
       {
         "type": "instruction",
         "baseStep": "5. Roast for 15-20 minutes - do not over-cook.",
         "notes": [
-          "5. Flip salmon skin side down, then brush the top with dill-garlic paste. Cook for 2 minutes."
+          "Flip salmon skin side down, then brush the top with dill-garlic paste. Cook for 2 minutes."
         ]
       }
     ]
@@ -2996,12 +2417,8 @@
       "url": "https://www.loveandlemons.com/greek-salad-dressing/"
     },
     "metadata": {
-      "cuisines": [
-        "greek"
-      ],
-      "mealTypes": [
-        "condiment"
-      ]
+      "cuisines": ["greek"],
+      "mealTypes": ["condiment"]
     },
     "ingredients": [
       "¼ cup extra-virgin olive oil",
@@ -3025,21 +2442,11 @@
       "url": "https://www.themediterraneandish.com/shish-tawook/"
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "cookingMethods": [
-        "grilled"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["middle-eastern"],
+      "proteins": ["chicken"],
+      "tags": ["quick"],
+      "cookingMethods": ["grilled"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "12 ounces chicken breast, cut into 1 inch cubes",
@@ -3079,21 +2486,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "proteins": [
-        "ground-turkey"
-      ],
-      "cookingMethods": [
-        "grilled"
-      ],
-      "tags": [
-        "healthy"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["middle-eastern"],
+      "proteins": ["ground-turkey"],
+      "cookingMethods": ["grilled"],
+      "tags": ["healthy"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "KOFTA:",
@@ -3135,17 +2532,12 @@
       {
         "type": "ingredient",
         "baseItem": "2 sprigs parsley chopped",
-        "notes": [
-          "I skipped the parsley since I didn't have any fresh"
-        ]
+        "notes": ["I skipped the parsley since I didn't have any fresh"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 sprigs mint leaves chopped",
-        "notes": [
-          "Used spearmint",
-          "Used peppermint"
-        ]
+        "notes": ["Used spearmint", "Used peppermint"]
       },
       {
         "type": "ingredient",
@@ -3165,37 +2557,27 @@
       {
         "type": "ingredient",
         "baseItem": "1 cup nonfat Greek yogurt",
-        "notes": [
-          "1/2 cup Greek yogurt"
-        ]
+        "notes": ["1/2 cup Greek yogurt"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 tablespoons chopped mint leaves",
-        "notes": [
-          "1 1/2 tablespoons chopped mint leaves"
-        ]
+        "notes": ["1 1/2 tablespoons chopped mint leaves"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 lemon juiced",
-        "notes": [
-          "1/2 tablespoon lemon juice"
-        ]
+        "notes": ["1/2 tablespoon lemon juice"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 clove garlic pressed",
-        "notes": [
-          "1 small clove garlic"
-        ]
+        "notes": ["1 small clove garlic"]
       },
       {
         "type": "ingredient",
         "baseItem": "Pinch of kosher salt",
-        "notes": [
-          "pinch of kosher salt"
-        ]
+        "notes": ["pinch of kosher salt"]
       },
       {
         "type": "instruction",
@@ -3229,22 +2611,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "british"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "proteins": [
-        "ground-turkey",
-        "pork"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "tags": [
-        "comfort-food"
-      ]
+      "cuisines": ["british"],
+      "cookingMethods": ["baked"],
+      "proteins": ["ground-turkey", "pork"],
+      "mealTypes": ["dinner"],
+      "tags": ["comfort-food"]
     },
     "ingredients": [
       "1-1 1/2 pounds potatoes, peeled and cut into chunks",
@@ -3273,9 +2644,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 onion, chopped",
-        "notes": [
-          "1/2 onion"
-        ]
+        "notes": ["1/2 onion"]
       },
       {
         "type": "ingredient",
@@ -3294,16 +2663,12 @@
       {
         "type": "ingredient",
         "baseItem": "1 ounce corn, thawed",
-        "notes": [
-          "2 ounces corn"
-        ]
+        "notes": ["2 ounces corn"]
       },
       {
         "type": "ingredient",
         "baseItem": "Paprika",
-        "notes": [
-          "smoked paprika"
-        ]
+        "notes": ["smoked paprika"]
       }
     ]
   },
@@ -3315,20 +2680,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "dishTypes": [
-        "tacos"
-      ],
-      "proteins": [
-        "ground-turkey",
-        "beans"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ]
+      "cuisines": ["mexican"],
+      "dishTypes": ["tacos"],
+      "proteins": ["ground-turkey", "beans"],
+      "mealTypes": ["dinner", "lunch"]
     },
     "ingredients": [
       "1 tablespoon olive oil",
@@ -3361,22 +2716,11 @@
       "url": "https://simplyscrumptiouseats.com/paula-deen-gumbo/"
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "proteins": [
-        "chicken",
-        "seafood"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "dishTypes": [
-        "soup"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["american"],
+      "proteins": ["chicken", "seafood"],
+      "cookingMethods": ["dutch-oven"],
+      "dishTypes": ["soup"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "¼ cup vegetable/ olive/ avocado oil",
@@ -3418,19 +2762,10 @@
       "url": "https://cooking.nytimes.com/recipes/1022749-hashweh-spiced-rice-and-meat-with-yogurt"
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "proteins": [
-        "beef"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "mealTypes": [
-        "dinner",
-        "side"
-      ]
+      "cuisines": ["middle-eastern"],
+      "proteins": ["beef"],
+      "cookingMethods": ["dutch-oven"],
+      "mealTypes": ["dinner", "side"]
     },
     "ingredients": [
       "For the Rice",
@@ -3480,16 +2815,12 @@
       {
         "type": "ingredient",
         "baseItem": "2 Persian or other mini cucumbers",
-        "notes": [
-          "I did 3 mini cucumbers instead"
-        ]
+        "notes": ["I did 3 mini cucumbers instead"]
       },
       {
         "type": "ingredient",
         "baseItem": "1½ cups plain Greek yogurt",
-        "notes": [
-          "I used whole milk plain yogurt (not greek)"
-        ]
+        "notes": ["I used whole milk plain yogurt (not greek)"]
       }
     ]
   },
@@ -3501,24 +2832,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "dishTypes": [
-        "sandwich"
-      ],
-      "tags": [
-        "quick",
-        "healthy"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ]
+      "cuisines": ["american"],
+      "dishTypes": ["sandwich"],
+      "tags": ["quick", "healthy"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["seafood", "fish"]
     },
     "ingredients": [
       "1 lb. raw shrimp, peeled and de-veined, tail off",
@@ -3547,23 +2865,17 @@
       {
         "type": "ingredient",
         "baseItem": "1 lb. raw shrimp, peeled and de-veined, tail off",
-        "notes": [
-          "2 filets tilapia, about 6 oz each"
-        ]
+        "notes": ["2 filets tilapia, about 6 oz each"]
       },
       {
         "type": "ingredient",
         "baseItem": "3 large sub buns or sandwich rolls",
-        "notes": [
-          "2 rolls"
-        ]
+        "notes": ["2 rolls"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 tablespoon and 2 teaspoons Cajun seasoning, divided",
-        "notes": [
-          "Use less next time (ours is very salty)"
-        ]
+        "notes": ["Use less next time (ours is very salty)"]
       },
       {
         "type": "ingredient",
@@ -3575,9 +2887,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon fresh chopped dill",
-        "notes": [
-          "1/2 teaspoon dried dill"
-        ]
+        "notes": ["1/2 teaspoon dried dill"]
       },
       {
         "type": "instruction",
@@ -3596,21 +2906,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "filipino"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "cookingMethods": [
-        "deep-fried"
-      ],
-      "proteins": [
-        "pork"
-      ],
-      "tags": [
-        "comfort-food"
-      ]
+      "cuisines": ["filipino"],
+      "mealTypes": ["side"],
+      "cookingMethods": ["deep-fried"],
+      "proteins": ["pork"],
+      "tags": ["comfort-food"]
     },
     "ingredients": [
       "1 tablespoon vegetable oil",
@@ -3645,44 +2945,32 @@
       {
         "type": "ingredient",
         "baseItem": "1 pound ground pork",
-        "notes": [
-          "Using 1 pound ground turkey"
-        ]
+        "notes": ["Using 1 pound ground turkey"]
       },
       {
         "type": "ingredient",
         "baseItem": "12 ounces water chestnuts, 1 can, minced",
-        "notes": [
-          "Using only 8 ounces"
-        ]
+        "notes": ["Using only 8 ounces"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 teaspoons soy sauce",
-        "notes": [
-          "I added a little extra"
-        ]
+        "notes": ["I added a little extra"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 ½ cups canola oil, for frying",
-        "notes": [
-          "2 tablespoons oil for brushing over the rolls to bake"
-        ]
+        "notes": ["2 tablespoons oil for brushing over the rolls to bake"]
       },
       {
         "type": "ingredient",
         "baseItem": "25 lumpia wrappers, or spring roll wrappers",
-        "notes": [
-          "I used egg roll wrappers"
-        ]
+        "notes": ["I used egg roll wrappers"]
       },
       {
         "type": "instruction",
         "baseStep": "3. Add the ground pork and cook for about 6 minutes, or until cooked through.",
-        "notes": [
-          "I seasoned here instead of the next step"
-        ]
+        "notes": ["I seasoned here instead of the next step"]
       },
       {
         "type": "instruction",
@@ -3694,9 +2982,7 @@
       {
         "type": "instruction",
         "baseStep": "6. Lay out one lumpia wrapper in a diamond shape and spoon 2 tablespoons of filling at the bottom of the wrapper, leaving about an inch and a half (3 cm) of space from the bottom point.",
-        "notes": [
-          "I used like 2.5-3 tablespoons of filling"
-        ]
+        "notes": ["I used like 2.5-3 tablespoons of filling"]
       },
       {
         "type": "instruction",
@@ -3708,9 +2994,7 @@
       {
         "type": "instruction",
         "baseStep": "9. Remove the lumpia from the oil and drain on a wire rack or paper towels.",
-        "notes": [
-          "Drain on paper towels"
-        ]
+        "notes": ["Drain on paper towels"]
       }
     ]
   },
@@ -3722,22 +3006,11 @@
       "url": "https://www.inthekitchenwithmatt.com/homemade-pizza-dough"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "bread"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["bread"],
+      "tags": ["cheesy"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["dinner", "lunch"]
     },
     "ingredients": [
       "4 cups of 00 flour, All-Purpose flour, or bread flour (480g)",
@@ -3766,9 +3039,7 @@
       {
         "type": "ingredient",
         "baseItem": "4 cups of 00 flour, All-Purpose flour, or bread flour (480g)",
-        "notes": [
-          "Definitely need to try using bread flour"
-        ]
+        "notes": ["Definitely need to try using bread flour"]
       },
       {
         "type": "ingredient",
@@ -3808,19 +3079,10 @@
       "url": "https://www.mochimommy.com/banana-matcha/"
     },
     "metadata": {
-      "dishTypes": [
-        "smoothie",
-        "beverages"
-      ],
-      "tags": [
-        "tea"
-      ],
-      "cookingMethods": [
-        "blender"
-      ],
-      "mealTypes": [
-        "breakfast"
-      ]
+      "dishTypes": ["smoothie", "beverages"],
+      "tags": ["tea"],
+      "cookingMethods": ["blender"],
+      "mealTypes": ["breakfast"]
     },
     "ingredients": [
       "1/2 banana",
@@ -3843,24 +3105,12 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "japanese"
-      ],
-      "dishTypes": [
-        "curry"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "tags": [
-        "comfort-food"
-      ]
+      "cuisines": ["japanese"],
+      "dishTypes": ["curry"],
+      "cookingMethods": ["dutch-oven"],
+      "mealTypes": ["dinner"],
+      "proteins": ["chicken"],
+      "tags": ["comfort-food"]
     },
     "ingredients": [
       "4 potatoes",
@@ -3876,7 +3126,7 @@
       "1 boullion cube",
       "1 package curry mix",
       "Salt and pepper to taste"
-      ],
+    ],
     "instructions": [
       "1. Peel and cut the potatoes into 1 inch chunks, store in cold water",
       "2. Peel and cut the carrots diagonally on one side and straight on the other, no bigger than 1 inch chunks",
@@ -3909,9 +3159,7 @@
       {
         "type": "ingredient",
         "baseItem": "4 potatoes",
-        "notes": [
-          "about 6 yellow potatoes, no need to peel"
-        ]
+        "notes": ["about 6 yellow potatoes, no need to peel"]
       },
       {
         "type": "ingredient",
@@ -3932,9 +3180,7 @@
       {
         "type": "instruction",
         "baseItem": "5. Peel, cut, and core the apple, store in salt water to stop browning",
-        "notes": [
-          "This time not peeling the apple"
-        ]
+        "notes": ["This time not peeling the apple"]
       },
       {
         "type": "instruction",
@@ -3976,22 +3222,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "dishTypes": [
-        "soup"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "beans"
-      ]
+      "cuisines": ["middle-eastern"],
+      "dishTypes": ["soup"],
+      "tags": ["meatless"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["beans"]
     },
     "ingredients": [
       "1 cup chopped onion",
@@ -4035,9 +3270,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Once vegetable stock has been absorbed, add the remaining 6 cups and continue to simmer for 35-40 minutes, or until lentils are tender.",
-        "notes": [
-          "lid on"
-        ]
+        "notes": ["lid on"]
       }
     ]
   },
@@ -4049,18 +3282,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "cookingMethods": [
-        "cast-iron-skillet"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "chicken"
-      ]
+      "cuisines": ["american"],
+      "cookingMethods": ["cast-iron-skillet"],
+      "mealTypes": ["dinner"],
+      "proteins": ["chicken"]
     },
     "ingredients": [
       "4 boneless skinless chicken breasts - OR 4-6 chicken thighs",
@@ -4087,16 +3312,12 @@
       {
         "type": "ingredient",
         "baseItem": "4 boneless skinless chicken breasts - OR 4-6 chicken thighs",
-        "notes": [
-          "I used 2 chicken breasts and 1/2 pound mushrooms"
-        ]
+        "notes": ["I used 2 chicken breasts and 1/2 pound mushrooms"]
       },
       {
         "type": "ingredient",
         "baseItem": "⅔ cup heavy cream - OR half & half plus 1 tablespoon corn starch",
-        "notes": [
-          "I used lactose-free milk + cornstarch"
-        ]
+        "notes": ["I used lactose-free milk + cornstarch"]
       },
       {
         "type": "instruction",
@@ -4115,10 +3336,7 @@
       "url": null
     },
     "metadata": {
-      "dishTypes": [
-        "beverages",
-        "sweet"
-      ]
+      "dishTypes": ["beverages", "sweet"]
     },
     "ingredients": [
       "1 cup granulated sugar",
@@ -4144,25 +3362,10 @@
       "url": "https://tarasmulticulturaltable.com/loco-moco-hawaiian-beef-and-egg-over-rice/"
     },
     "metadata": {
-      "cuisines": [
-        "american",
-        "hawaiian"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch", 
-        "brunch"
-      ],
-      "proteins": [
-        "meat-substitute",
-        "ground-turkey",
-        "ground-beef",
-        "egg"
-      ],
-      "tags": [
-        "meatless",
-        "comfort-food"
-      ]
+      "cuisines": ["american", "hawaiian"],
+      "mealTypes": ["dinner", "lunch", "brunch"],
+      "proteins": ["meat-substitute", "ground-turkey", "ground-beef", "egg"],
+      "tags": ["meatless", "comfort-food"]
     },
     "ingredients": [
       "For the beef:",
@@ -4211,9 +3414,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/2 teaspoon salt",
-        "notes": [
-          "use 1 teaspoon steak seasoning instead of salt and pepper"
-        ]
+        "notes": ["use 1 teaspoon steak seasoning instead of salt and pepper"]
       },
       {
         "type": "ingredient",
@@ -4225,9 +3426,7 @@
       {
         "type": "ingredient",
         "baseItem": "8 oz. mushrooms sliced",
-        "notes": [
-          "Try chopping the mushrooms smaller next time"
-        ]
+        "notes": ["Try chopping the mushrooms smaller next time"]
       },
       {
         "type": "ingredient",
@@ -4246,9 +3445,7 @@
       {
         "type": "ingredient",
         "baseItem": "2 cups steamed white rice",
-        "notes": [
-          "1 cup batch of rice in the rice cooker"
-        ]
+        "notes": ["1 cup batch of rice in the rice cooker"]
       },
       {
         "type": "instruction",
@@ -4267,27 +3464,12 @@
       "url": "https://pin.it/1uf3xjfKY"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "soup",
-        "stew"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "tags": [
-        "quick",
-        "comfort-food"
-      ],
-      "proteins": [
-        "pork",
-        "beans"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["soup", "stew"],
+      "cookingMethods": ["dutch-oven"],
+      "mealTypes": ["dinner"],
+      "tags": ["quick", "comfort-food"],
+      "proteins": ["pork", "beans"]
     },
     "ingredients": [
       "2 tablespoons olive oil",
@@ -4317,30 +3499,22 @@
       {
         "type": "ingredient",
         "baseItem": "1 small parsnip, peeled and diced",
-        "notes": [
-          "I used a carrot instead"
-        ]
+        "notes": ["I used a carrot instead"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 large garlic cloves, finely chopped",
-        "notes": [
-          "I used three medium cloves"
-        ]
+        "notes": ["I used three medium cloves"]
       },
       {
         "type": "ingredient",
         "baseItem": "100 g (1 cup) orzo",
-        "notes": [
-          "Try using less next time, like 3/4 cup"
-        ]
+        "notes": ["Try using less next time, like 3/4 cup"]
       },
       {
         "type": "ingredient",
         "baseItem": "1.25 litres (5 cups) chicken stock",
-        "notes": [
-          "I think I added a little more broth, but it was very thick"
-        ]
+        "notes": ["I think I added a little more broth, but it was very thick"]
       },
       {
         "type": "ingredient",
@@ -4353,9 +3527,7 @@
       {
         "type": "ingredient",
         "baseItem": "20 oven-baked meatballs",
-        "notes": [
-          "The costco frozen meatballs were great in this"
-        ]
+        "notes": ["The costco frozen meatballs were great in this"]
       },
       {
         "type": "instruction",
@@ -4374,22 +3546,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mediterranean"
-      ],
-      "tags": [
-        "healthy"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ]
+      "cuisines": ["mediterranean"],
+      "tags": ["healthy"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["dinner"],
+      "proteins": ["seafood", "fish"]
     },
     "ingredients": [
       "12 oz. skin on salmon",
@@ -4416,23 +3577,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "proteins": [
-        "ground-turkey",
-        "beans"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "tags": [
-        "cheesy",
-        "comfort-food"
-      ]
+      "cuisines": ["mexican"],
+      "proteins": ["ground-turkey", "beans"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["dinner"],
+      "tags": ["cheesy", "comfort-food"]
     },
     "ingredients": [
       "4-6 large red or green bell peppers, supplement with ramekins",
@@ -4451,7 +3600,6 @@
       "4. Serve right away while the tops are still covered with melted cheese."
     ],
     "iterations": [
-
       {
         "type": "ingredient",
         "baseItem": "1/2 tbsp taco seasoning",
@@ -4480,9 +3628,7 @@
       {
         "type": "instruction",
         "baseStep": "2. Preheat the oven to 350 °F. Rinse black beans and thaw corn. Combine it together with cooked rice, ground turkey, taco seasoning, 1/2 cup of cheese and salsa.",
-        "notes": [
-          "Add the onions and garlic in here as well."
-        ]
+        "notes": ["Add the onions and garlic in here as well."]
       },
       {
         "type": "instruction",
@@ -4501,21 +3647,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "cookingMethods": [
-        "food-processor"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "proteins": [
-        "nuts"
-      ]
+      "cuisines": ["middle-eastern"],
+      "tags": ["meatless"],
+      "cookingMethods": ["food-processor"],
+      "mealTypes": ["side"],
+      "proteins": ["nuts"]
     },
     "ingredients": [
       "2 red bell peppers",
@@ -4541,37 +3677,27 @@
       {
         "type": "ingredient",
         "baseItem": "2 red bell peppers",
-        "notes": [
-          "should be about 1/2 a 15 oz jar"
-        ]
+        "notes": ["should be about 1/2 a 15 oz jar"]
       },
       {
         "type": "ingredient",
         "baseItem": "3/4 cup breadcrumbs",
-        "notes": [
-          "I used panko"
-        ]
+        "notes": ["I used panko"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 teaspoon cumin",
-        "notes": [
-          "1 teaspoon cumin"
-        ]
+        "notes": ["1 teaspoon cumin"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/4 teaspoon cayenne",
-        "notes": [
-          "1/2 teaspoon cayenne"
-        ]
+        "notes": ["1/2 teaspoon cayenne"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/4 teaspoon salt",
-        "notes": [
-          "1/2 teaspoon salt"
-        ]
+        "notes": ["1/2 teaspoon salt"]
       }
     ]
   },
@@ -4583,18 +3709,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "cookingMethods": [
-        "grilled"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["middle-eastern"],
+      "proteins": ["chicken"],
+      "cookingMethods": ["grilled"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 lb. chicken breasts, sliced into 1/2 inch wide slices",
@@ -4646,23 +3764,11 @@
       "url": "https://plantbasedrdblog.com/2023/08/nacho-cashew-cheese-sauce/"
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "tags": [
-        "healthy",
-        "cheesy",
-        "meatless"
-      ],
-      "cookingMethods": [
-        "blender"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "proteins": [
-        "nuts"
-      ]
+      "cuisines": ["mexican"],
+      "tags": ["healthy", "cheesy", "meatless"],
+      "cookingMethods": ["blender"],
+      "mealTypes": ["side"],
+      "proteins": ["nuts"]
     },
     "ingredients": [
       "3/4 cup raw cashews",
@@ -4684,9 +3790,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/4 tsp kosher salt plus more to taste",
-        "notes": [
-          "I used about 1/2 tsp"
-        ]
+        "notes": ["I used about 1/2 tsp"]
       },
       {
         "type": "instruction",
@@ -4705,19 +3809,10 @@
       "url": null
     },
     "metadata": {
-      "tags": [
-        "healthy"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "tags": ["healthy"],
+      "proteins": ["seafood", "fish"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "12 oz of fish, I used cod",
@@ -4758,15 +3853,9 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "dishTypes": [
-        "vegetable"
-      ]
+      "cuisines": ["american"],
+      "mealTypes": ["side"],
+      "dishTypes": ["vegetable"]
     },
     "ingredients": [
       "1 potato, washed (optionally can be peeled)",
@@ -4790,13 +3879,8 @@
       "url": "https://tasteofrecipe.net/pan-fried-tilapia-with-lemon-butter-sauce/"
     },
     "metadata": {
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "fish", 
-        "seafood"
-      ]
+      "mealTypes": ["dinner"],
+      "proteins": ["fish", "seafood"]
     },
     "ingredients": [
       "2 tilapia filets, around 6 oz each",
@@ -4826,19 +3910,10 @@
       "url": "https://www.finecooking.com/recipe/pan-seared-gnocchi-with-browned-butter-sage"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "mealTypes": [
-        "dinner",
-        "side"
-      ]
+      "cuisines": ["italian"],
+      "tags": ["meatless"],
+      "dishTypes": ["pasta"],
+      "mealTypes": ["dinner", "side"]
     },
     "ingredients": [
       "2 lb. russet potatoes (about 4 medium), scrubbed",
@@ -4875,16 +3950,9 @@
       "url": "https://www.gimmesomeoven.com/quick-pickled-red-onions/"
     },
     "metadata": {
-      "mealTypes": [
-        "condiment",
-        "side"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "dishTypes": [
-        "vegetable"
-      ]
+      "mealTypes": ["condiment", "side"],
+      "tags": ["quick"],
+      "dishTypes": ["vegetable"]
     },
     "ingredients": [
       "Onion, very thinly sliced",
@@ -4903,9 +3971,7 @@
       {
         "type": "ingredient",
         "baseItem": "Onion, very thinly sliced",
-        "notes": [
-          "Use red onion for a the nice pink color"
-        ]
+        "notes": ["Use red onion for a the nice pink color"]
       }
     ]
   },
@@ -4917,17 +3983,9 @@
       "url": "https://www.seriouseats.com/quick-pickled-cucumbers-rice-vinegar-recipe"
     },
     "metadata": {
-      "cuisines": [
-        "vietnamese",
-        "chinese"
-      ],
-      "dishTypes": [
-        "vegetable"
-      ],
-      "mealTypes": [
-        "condiment",
-        "side"
-      ]
+      "cuisines": ["vietnamese", "chinese"],
+      "dishTypes": ["vegetable"],
+      "mealTypes": ["condiment", "side"]
     },
     "ingredients": [
       "1 cup rice wine vinegar",
@@ -4949,18 +4007,10 @@
       "url": "https://feelgoodfoodie.net/recipe/red-curry-shrimp-coconut/"
     },
     "metadata": {
-      "cuisines": [
-        "thai"
-      ],
-      "dishTypes": [
-        "curry"
-      ],
-      "proteins": [
-        "seafood"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["thai"],
+      "dishTypes": ["curry"],
+      "proteins": ["seafood"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "2 tablespoons olive oil",
@@ -5002,21 +4052,11 @@
       "url": "https://www.mccormick.com/gourmet/recipes/main-dishes/red-pepper-pesto-shrimp-pasta"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "pasta"
-      ],
-      "tags": [
-        "cheesy"
-      ],
-      "proteins": [
-        "seafood"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["pasta"],
+      "tags": ["cheesy"],
+      "proteins": ["seafood"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 teaspoon olive oil",
@@ -5054,9 +4094,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/4 teaspoon red pepper flakes",
-        "notes": [
-          "A little less spice next time"
-        ]
+        "notes": ["A little less spice next time"]
       }
     ]
   },
@@ -5068,19 +4106,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "dishTypes": [
-        "tacos"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "mealTypes": [
-        "lunch",
-        "dinner"
-      ]
+      "cuisines": ["mexican"],
+      "dishTypes": ["tacos"],
+      "tags": ["meatless"],
+      "mealTypes": ["lunch", "dinner"]
     },
     "ingredients": [
       "1 head of cauliflower",
@@ -5107,28 +4136,12 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "african"
-      ],
-      "dishTypes": [
-        "vegetable"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "proteins": [
-        "egg"
-      ],
-      "tags": [
-        "healthy",
-        "meatless"
-      ],
-      "mealTypes": [
-        "breakfast",
-        "brunch",
-        "lunch",
-        "dinner"
-      ]
+      "cuisines": ["african"],
+      "dishTypes": ["vegetable"],
+      "cookingMethods": ["baked"],
+      "proteins": ["egg"],
+      "tags": ["healthy", "meatless"],
+      "mealTypes": ["breakfast", "brunch", "lunch", "dinner"]
     },
     "ingredients": [
       "3 tomatoes",
@@ -5159,18 +4172,10 @@
       "url": null
     },
     "metadata": {
-      "cookingMethods": [
-        "sheet-pan"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cookingMethods": ["sheet-pan"],
+      "tags": ["quick"],
+      "proteins": ["chicken"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "Chicken",
@@ -5216,14 +4221,8 @@
       "url": "https://www.foodlovinfamily.com/roasted-red-pepper-dip/#wprm-recipe-container-68470"
     },
     "metadata": {
-      "tags": [
-        "cheesy",
-        "meatless"
-      ],
-      "mealTypes": [
-        "side",
-        "condiment"
-      ]
+      "tags": ["cheesy", "meatless"],
+      "mealTypes": ["side", "condiment"]
     },
     "ingredients": [
       "1 8 oz. cream cheese, softened",
@@ -5251,15 +4250,9 @@
       "url": null
     },
     "metadata": {
-      "dishTypes": [
-        "vegetable"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["vegetable"],
+      "cookingMethods": ["baked"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "1 rutabega cut into spears",
@@ -5287,13 +4280,8 @@
       "url": "https://bakerbynature.com/make-easy-salted-caramel-sauce/"
     },
     "metadata": {
-      "dishTypes": [
-        "sweet"
-      ],
-      "mealTypes": [
-        "condiment",
-        "dessert"
-      ]
+      "dishTypes": ["sweet"],
+      "mealTypes": ["condiment", "dessert"]
     },
     "ingredients": [
       "1 cup granulated sugar",
@@ -5314,16 +4302,12 @@
       {
         "type": "instruction",
         "baseStep": "3. Add in the butter and bring the mixture to slow boil over medium-heat. Continue cooking until the mixture turns a deep golden brown/copper color, about 9 to 10 minutes, maybe longer depending on your stove. Do not stir during this process!",
-        "notes": [
-          "It took a lot longer for me, at least 20 minutes"
-        ]
+        "notes": ["It took a lot longer for me, at least 20 minutes"]
       },
       {
         "type": "instruction",
         "baseStep": "5. Finally, stir in the vanilla and sea salt. Vigorously whisk the mixture smooth and set aside to cool. Store caramel in the fridge until needed.",
-        "notes": [
-          "It was very thin, but it thickened up after cooling."
-        ]
+        "notes": ["It was very thin, but it thickened up after cooling."]
       }
     ]
   },
@@ -5335,22 +4319,11 @@
       "url": "https://www.eatingwell.com/recipe/249090/sausage-gumbo/"
     },
     "metadata": {
-      "cuisines": [
-        "american"
-      ],
-      "dishTypes": [
-        "soup",
-        "stew"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "turkey-sausage"
-      ]
+      "cuisines": ["american"],
+      "dishTypes": ["soup", "stew"],
+      "cookingMethods": ["crockpot"],
+      "mealTypes": ["dinner"],
+      "proteins": ["turkey-sausage"]
     },
     "ingredients": [
       "12 ounces hot Italian turkey sausage links, diced",
@@ -5374,9 +4347,7 @@
       {
         "type": "ingredient",
         "baseItem": "12 ounces hot Italian turkey sausage links, diced",
-        "notes": [
-          "I used Andouille pork sausage links, precooked"
-        ]
+        "notes": ["I used Andouille pork sausage links, precooked"]
       }
     ]
   },
@@ -5388,16 +4359,9 @@
       "url": "https://www.leftyspoon.com/2016/11/01https://www.leftyspoon.com/2016/11/01/savory-honeynut-squash-soup//savory-honeynut-squash-soup/"
     },
     "metadata": {
-      "dishTypes": [
-        "soup",
-        "vegetable"
-      ],
-      "tags": [
-        "meatless"
-      ],
-      "mealTypes": [
-        "side"
-      ]
+      "dishTypes": ["soup", "vegetable"],
+      "tags": ["meatless"],
+      "mealTypes": ["side"]
     },
     "ingredients": [
       "2 large 1-pound each Honeynut squash, peeled, seeded, and cut into 1-inch cubes",
@@ -5422,23 +4386,17 @@
       {
         "type": "ingredient",
         "baseItem": "2 large 1-pound each Honeynut squash, peeled, seeded, and cut into 1-inch cubes",
-        "notes": [
-          "Works with Butternut squash too"
-        ]
+        "notes": ["Works with Butternut squash too"]
       },
       {
         "type": "instruction",
         "baseStep": "2. In a large bowl, toss the vegetables with the thyme, oil, salt, and pepper. Turn them out onto the baking sheet in an even layer.",
-        "notes": [
-          "Next time I should try tossing with tomato paste as well"
-        ]
+        "notes": ["Next time I should try tossing with tomato paste as well"]
       },
       {
         "type": "instruction",
         "baseStep": "3. Roast the vegetables for 45 minutes. Remove the sheet pan from the oven and let the vegetables cool for at least 15 minutes, until no longer piping hot.",
-        "notes": [
-          "Roast a little longer next time"
-        ]
+        "notes": ["Roast a little longer next time"]
       }
     ]
   },
@@ -5450,19 +4408,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "dishTypes": [
-        "tacos"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "seafood"
-      ]
+      "cuisines": ["mexican"],
+      "dishTypes": ["tacos"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["seafood"]
     },
     "ingredients": [
       "1/2 pound shrimp, peeled and deveined, tail off",
@@ -5494,28 +4443,12 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "american",
-        "tex-mex"
-      ],
-      "dishTypes": [
-        "soup",
-        "chili"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "ground-turkey",
-        "beans"
-      ],
-      "tags": [
-        "comfort-food"
-      ]
+      "cuisines": ["american", "tex-mex"],
+      "dishTypes": ["soup", "chili"],
+      "cookingMethods": ["crockpot"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["ground-turkey", "beans"],
+      "tags": ["comfort-food"]
     },
     "ingredients": [
       "1lb ground turkey",
@@ -5553,16 +4486,9 @@
       "url": "https://www.recipetineats.com/pancake-recipe/#wprm-recipe-container-21877"
     },
     "metadata": {
-      "mealTypes": [
-        "breakfast",
-        "brunch"
-      ],
-      "dishTypes": [
-        "sweet"
-      ],
-      "tags": [
-        "pantry"
-      ]
+      "mealTypes": ["breakfast", "brunch"],
+      "dishTypes": ["sweet"],
+      "tags": ["pantry"]
     },
     "ingredients": [
       "2 cups all purpose flour",
@@ -5595,19 +4521,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "proteins": [
-        "seafood"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ]
+      "cuisines": ["mexican"],
+      "tags": ["quick"],
+      "proteins": ["seafood"],
+      "mealTypes": ["dinner", "lunch"]
     },
     "ingredients": [
       "2 tablespoons paprika",
@@ -5640,18 +4557,10 @@
       "url": "https://www.figjar.com/slow-cooker-chipotle-chicken/?utm_source=Pinterest&utm_medium=organic#tasty-recipes-14472-jump-target"
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "cookingMethods": [
-        "crockpot"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["mexican"],
+      "cookingMethods": ["crockpot"],
+      "proteins": ["chicken"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1 1/2 lbs boneless, chicken breast",
@@ -5681,14 +4590,8 @@
       "url": "https://www.skinnytaste.com/slow-roasted-salmon/"
     },
     "metadata": {
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "fish",
-        "seafood"
-      ]
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["fish", "seafood"]
     },
     "ingredients": [
       "1 2-pound whole wild salmon filet, with skin, at least 1 1/4 inches thick",
@@ -5712,65 +4615,47 @@
       {
         "type": "ingredient",
         "baseItem": "1 2-pound whole wild salmon filet, with skin, at least 1 1/4 inches thick",
-        "notes": [
-          "12 oz salmon filet"
-        ]
+        "notes": ["12 oz salmon filet"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/3 cup light sour cream",
-        "notes": [
-          "3 tablespoons sour cream (try with greek yogurt next time)"
-        ]
+        "notes": ["3 tablespoons sour cream (try with greek yogurt next time)"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 tablespoons Dijon mustard, to taste",
-        "notes": [
-          "1 tablespoon dijon mustard"
-        ]
+        "notes": ["1 tablespoon dijon mustard"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 tablespoons fresh dill, finely chopped, plus more for garnish",
-        "notes": [
-          "1 teaspoon dried dill"
-        ]
+        "notes": ["1 teaspoon dried dill"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 tablespoon drained capers, finely chopped, plus 1 tablespoon of brine",
-        "notes": [
-          "1/2 tablespoon drained capers plus 1/2 tablespoon of brine"
-        ]
+        "notes": ["1/2 tablespoon drained capers plus 1/2 tablespoon of brine"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon kosher salt",
-        "notes": [
-          "1/2 teaspoon kosher salt"
-        ]
+        "notes": ["1/2 teaspoon kosher salt"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/4 teaspoon fresh ground black pepper",
-        "notes": [
-          "1/8 teaspoon fresh ground black pepper"
-        ]
+        "notes": ["1/8 teaspoon fresh ground black pepper"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 lemon",
-        "notes": [
-          "1/2 lemon"
-        ]
+        "notes": ["1/2 lemon"]
       },
       {
         "type": "instruction",
         "baseStep": "2. In a small bowl, combine the sour cream, 2 tablespoons of mustard, the dill, capers, caper brine, salt, and pepper. Zest half of the lemon into to the bowl, then cut it in half and squeeze in the juice from half. Mix to combine. The sauce should be thick but drizzle-able; if it's too thick, add water a small splash at a time until it thins out (or more lemon juice if you like).",
-        "notes": [
-          "I forgot to chop the capers but it still tasted nice"
-        ]
+        "notes": ["I forgot to chop the capers but it still tasted nice"]
       },
       {
         "type": "instruction",
@@ -5782,9 +4667,7 @@
       {
         "type": "instruction",
         "baseStep": "5. Let the salmon rest for 5 minutes, during which time it will come up another 5ºF.",
-        "notes": [
-          "Mine didn't come up in temperature"
-        ]
+        "notes": ["Mine didn't come up in temperature"]
       }
     ]
   },
@@ -5796,15 +4679,9 @@
       "url": null
     },
     "metadata": {
-      "dishTypes": [
-        "bread"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "tags": [
-        "pantry"
-      ]
+      "dishTypes": ["bread"],
+      "mealTypes": ["side"],
+      "tags": ["pantry"]
     },
     "ingredients": [
       "2 cups lukewarm water (about 105 degrees)",
@@ -5836,9 +4713,7 @@
       {
         "type": "instruction",
         "baseStep": "1. In the stand mixer bowl, combine the water, yeast, dry milk, and 2 cups of flour. Let sit for 5-8 minutes. This is called preparing \"the sponge\" for the dough.",
-        "notes": [
-          "This took longer for me"
-        ]
+        "notes": ["This took longer for me"]
       },
       {
         "type": "instruction",
@@ -5858,9 +4733,7 @@
       {
         "type": "instruction",
         "baseStep": "8. Bake at 400 degrees for 15-20 minutes until tops of rolls are golden brown. Butter the tops of the hot rolls when they come out of the oven. Let cool for 5-10 minutes and enjoy!",
-        "notes": [
-          "Use compound butter for more flavor"
-        ]
+        "notes": ["Use compound butter for more flavor"]
       }
     ]
   },
@@ -5872,18 +4745,10 @@
       "url": "https://www.justalittlebitofbacon.com/spanish-potato-chorizo-soup/"
     },
     "metadata": {
-      "cuisines": [
-        "spanish"
-      ],
-      "dishTypes": [
-        "soup"
-      ],
-      "proteins": [
-        "pork"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["spanish"],
+      "dishTypes": ["soup"],
+      "proteins": ["pork"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "4 slices bacon, chopped",
@@ -5924,9 +4789,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 large white onion, finely diced",
-        "notes": [
-          "add 1 green bell peppers, diced"
-        ]
+        "notes": ["add 1 green bell peppers, diced"]
       },
       {
         "type": "ingredient",
@@ -5939,9 +4802,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/4 cup heavy cream",
-        "notes": [
-          "an extra 3/4 cup (ish) heavy cream"
-        ]
+        "notes": ["an extra 3/4 cup (ish) heavy cream"]
       },
       {
         "type": "ingredient",
@@ -5954,38 +4815,27 @@
       {
         "type": "instruction",
         "baseStep": "2. Pour out all but 2 tablespoons of the fat.",
-        "notes": [
-          "I had about 1 tablespoon of bacon fat and didn't add more"
-        ]
+        "notes": ["I had about 1 tablespoon of bacon fat and didn't add more"]
       },
       {
         "type": "instruction",
         "baseStep": "4. Reduce the heat to low and add the onion. Cook for 5-6 minutes, or until it is soft and a little browned around the edges.",
-        "notes": [
-          "add the bell pepper with the onion"
-        ]
+        "notes": ["add the bell pepper with the onion"]
       },
       {
         "type": "instruction",
         "baseStep": "7. Pour in the chicken stock. Add the potatoes and return the bacon to the pot.",
-        "notes": [
-          "add the tomato here?",
-          "Add dried parsley here if using"
-        ]
+        "notes": ["add the tomato here?", "Add dried parsley here if using"]
       },
       {
         "type": "instruction",
         "baseStep": "9. Add the cream and stir in. Taste the soup and add salt, pepper, and more cayenne to taste.",
-        "notes": [
-          "Only add a little pepper. It took maybe 1/2 teaspoon salt."
-        ]
+        "notes": ["Only add a little pepper. It took maybe 1/2 teaspoon salt."]
       },
       {
         "type": "instruction",
         "baseStep": "10. Stir in the parsley and serve with crusty bread.",
-        "notes": [
-          "top with grated parmesan cheese, if desired"
-        ]
+        "notes": ["top with grated parmesan cheese, if desired"]
       }
     ]
   },
@@ -5997,20 +4847,10 @@
       "url": "https://www.yeprecipes.com/img-split-pea-and-pork-soup-1834.htm"
     },
     "metadata": {
-      "dishTypes": [
-        "soup"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "beans",
-        "pork"
-      ]
+      "dishTypes": ["soup"],
+      "cookingMethods": ["dutch-oven"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["beans", "pork"]
     },
     "ingredients": [
       "1 Tablespoon olive oil",
@@ -6053,9 +4893,7 @@
       {
         "type": "ingredient",
         "baseItem": "2 medium carrots, sliced",
-        "notes": [
-          "Might try adding 2 ribs celery next time"
-        ]
+        "notes": ["Might try adding 2 ribs celery next time"]
       }
     ]
   },
@@ -6067,22 +4905,11 @@
       "url": "https://www.seriouseats.com/steamed-buns-grilled-shrimp-sriracha-mayo-recipe"
     },
     "metadata": {
-      "cuisines": [
-        "chinese"
-      ],
-      "dishTypes": [
-        "sandwich"
-      ],
-      "cookingMethods": [
-        "grilled"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "proteins": [
-        "seafood"
-      ]
+      "cuisines": ["chinese"],
+      "dishTypes": ["sandwich"],
+      "cookingMethods": ["grilled"],
+      "mealTypes": ["dinner", "lunch"],
+      "proteins": ["seafood"]
     },
     "ingredients": [
       "12 large shrimp, peeled and deveined",
@@ -6117,21 +4944,10 @@
       "url": "https://lifemadesimplebakes.com/summer-corn-and-zucchini-chowder-5/#wprm-recipe-container-35083"
     },
     "metadata": {
-      "dishTypes": [
-        "soup",
-        "vegetable"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch",
-        "side"
-      ],
-      "proteins": [
-        "pork"
-      ]
+      "dishTypes": ["soup", "vegetable"],
+      "cookingMethods": ["dutch-oven"],
+      "mealTypes": ["dinner", "lunch", "side"],
+      "proteins": ["pork"]
     },
     "ingredients": [
       "4 strips bacon",
@@ -6163,30 +4979,22 @@
       {
         "type": "ingredient",
         "baseItem": "5 ears corn - cut off from the cob",
-        "notes": [
-          "3 3/4 cup frozen corn, thawed"
-        ]
+        "notes": ["3 3/4 cup frozen corn, thawed"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 russet potatoes - peeled and cut into 1/4-inch cubes",
-        "notes": [
-          "3 yellow potatoes was about right"
-        ]
+        "notes": ["3 yellow potatoes was about right"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 1/4 tsp kosher sea salt",
-        "notes": [
-          "I did much less, around 1/2 teaspoon"
-        ]
+        "notes": ["I did much less, around 1/2 teaspoon"]
       },
       {
         "type": "ingredient",
         "baseItem": "1/2 tsp paprika",
-        "notes": [
-          "1/4 tsp smoked paprika and 1/4 tsp paprika"
-        ]
+        "notes": ["1/4 tsp smoked paprika and 1/4 tsp paprika"]
       },
       {
         "type": "ingredient",
@@ -6198,9 +5006,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 large zucchini - cut into quarters lengthwise, then sliced",
-        "notes": [
-          "or just 2 large zucchini, skip the yellow squash"
-        ]
+        "notes": ["or just 2 large zucchini, skip the yellow squash"]
       },
       {
         "type": "instruction",
@@ -6219,18 +5025,10 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "indian"
-      ],
-      "cookingMethods": [
-        "grilled"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "chicken"
-      ]
+      "cuisines": ["indian"],
+      "cookingMethods": ["grilled"],
+      "mealTypes": ["dinner"],
+      "proteins": ["chicken"]
     },
     "ingredients": [
       "1 pound chicken",
@@ -6273,9 +5071,7 @@
       {
         "type": "ingredient",
         "baseItem": "3/4 Tablespoon ginger garlic paste",
-        "notes": [
-          "I did fresh ginger and garlic"
-        ]
+        "notes": ["I did fresh ginger and garlic"]
       },
       {
         "type": "ingredient",
@@ -6287,23 +5083,17 @@
       {
         "type": "ingredient",
         "baseItem": "1 teaspoon dried fenugreek",
-        "notes": [
-          "I used dijon mustard"
-        ]
+        "notes": ["I used dijon mustard"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 to 2 green chilies",
-        "notes": [
-          "I used one jalepeno"
-        ]
+        "notes": ["I used one jalepeno"]
       },
       {
         "type": "ingredient",
         "baseItem": "Optional: 3 Tablespoons coconut",
-        "notes": [
-          "I used unsweetened"
-        ]
+        "notes": ["I used unsweetened"]
       }
     ]
   },
@@ -6315,22 +5105,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "thai"
-      ],
-      "dishTypes": [
-        "curry"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "fish",
-        "seafood"
-      ]
+      "cuisines": ["thai"],
+      "dishTypes": ["curry"],
+      "tags": ["quick"],
+      "mealTypes": ["dinner"],
+      "proteins": ["fish", "seafood"]
     },
     "ingredients": [
       "1 tablespoon + 1 teaspoon coconut oil",
@@ -6358,25 +5137,17 @@
       {
         "type": "ingredient",
         "baseItem": "1 tablespoon + 1 teaspoon coconut oil",
-        "notes": [
-          "Use 1 teaspoon coconut oil + 1 tablespoon chili garlic oil"
-        ]
+        "notes": ["Use 1 teaspoon coconut oil + 1 tablespoon chili garlic oil"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 pound skinless cod (4 fillets), patted dry",
-        "notes": [
-          "I used frozen",
-          "Same"
-        ]
+        "notes": ["I used frozen", "Same"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 bell peppers, sliced",
-        "notes": [
-          "I used 1 red and 1 green",
-          "Instead, use 1/2 onion, diced"
-        ]
+        "notes": ["I used 1 red and 1 green", "Instead, use 1/2 onion, diced"]
       },
       {
         "type": "ingredient",
@@ -6389,9 +5160,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 can coconut milk, shaken",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "ingredient",
@@ -6404,9 +5173,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/2 tablespoon sesame oil",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "ingredient",
@@ -6419,9 +5186,7 @@
       {
         "type": "ingredient",
         "baseItem": "Salt and pepper to taste",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "ingredient",
@@ -6434,16 +5199,12 @@
       {
         "type": "ingredient",
         "baseItem": "Thai basil to garnish",
-        "notes": [
-          "Should be sliced or torn"
-        ]
+        "notes": ["Should be sliced or torn"]
       },
       {
         "type": "instruction",
         "baseStep": "1. Add 1 teaspoon of coconut oil to cast iron skillet over medium heat. Season cod on both sides with salt and pepper, then place in the skillet and cook for about 2 minutes on each side. Remove fish and set aside.",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "instruction",
@@ -6455,9 +5216,7 @@
       {
         "type": "instruction",
         "baseStep": "3. Meanwhile, heat the saute pan over medium heat. Add sesame oil, then add bok choy. Season to taste and saute until cooked through and lightly charred, stirring occasionally.",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "instruction",
@@ -6469,23 +5228,17 @@
       {
         "type": "instruction",
         "baseStep": "5. Add the coconut milk to the cast iron skillet, stir, and bring to a simmer. Taste and add more curry paste if needed. Add fish sauce and stir.",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "instruction",
         "baseStep": "6. Add the fish back to the pan, moving the peppers to the side to cover it in sauce. Reduce heat to low and simmer 2 minutes to allow the fish to reheat and absorb the curry.",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       },
       {
         "type": "instruction",
         "baseStep": "7. Place rice in each bowl, add bok choy, place one piece of fish and peppers in each bowl and spoon sauce over each. Top with thai basil.",
-        "notes": [
-          "Same"
-        ]
+        "notes": ["Same"]
       }
     ]
   },
@@ -6497,22 +5250,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "thai"
-      ],
-      "cookingMethods": [
-        "wok"
-      ],
-      "dishTypes": [
-        "curry",
-        "pasta"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "seafood"
-      ]
+      "cuisines": ["thai"],
+      "cookingMethods": ["wok"],
+      "dishTypes": ["curry", "pasta"],
+      "mealTypes": ["dinner"],
+      "proteins": ["seafood"]
     },
     "ingredients": [
       "6 ounces thin rice noodles (3 servings)",
@@ -6541,23 +5283,17 @@
       {
         "type": "ingredient",
         "baseItem": "Salt and pepper to taste",
-        "notes": [
-          "Maybe a splash of lime juice"
-        ]
+        "notes": ["Maybe a splash of lime juice"]
       },
       {
         "type": "instruction",
         "baseStep": "2. Meanwhile, heat the wok over medium high heat, and add the coconut oil. Add the shrimp, salt and pepper to taste. Stir and cook, about 2 minutes per side. Add the chili garlic oil, garlic, and ginger at the end and stir.",
-        "notes": [
-          "Next time try removing the shrimp from the pan here."
-        ]
+        "notes": ["Next time try removing the shrimp from the pan here."]
       },
       {
         "type": "instruction",
         "baseStep": "5. When the noodles are done, add them to the wok. Turn off the heat and add the basil or cilantro. Toss until well mixed.",
-        "notes": [
-          "Add the shrimp back in. Add a splash of lime juice."
-        ]
+        "notes": ["Add the shrimp back in. Add a splash of lime juice."]
       }
     ]
   },
@@ -6569,23 +5305,11 @@
       "url": "https://www.melskitchencafe.com/the-best-leftover-turkey-soup/"
     },
     "metadata": {
-      "dishTypes": [
-        "soup"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch"
-      ],
-      "cookingMethods": [
-        "dutch-oven"
-      ],
-      "proteins": [
-        "turkey"
-      ],
-      "tags": [
-        "leftovers",
-        "comfort-food"
-      ]
+      "dishTypes": ["soup"],
+      "mealTypes": ["dinner", "lunch"],
+      "cookingMethods": ["dutch-oven"],
+      "proteins": ["turkey"],
+      "tags": ["leftovers", "comfort-food"]
     },
     "ingredients": [
       "1 tablespoon butter",
@@ -6613,44 +5337,32 @@
       {
         "type": "ingredient",
         "baseItem": "½ cup chopped carrots",
-        "notes": [
-          "2 medium carrots, sliced, halve or quarter the large slices"
-        ]
+        "notes": ["2 medium carrots, sliced, halve or quarter the large slices"]
       },
       {
         "type": "ingredient",
         "baseItem": "½ cup chopped celery",
-        "notes": [
-          "2 celery ribs, sliced, halve the large slices"
-        ]
+        "notes": ["2 celery ribs, sliced, halve the large slices"]
       },
       {
         "type": "ingredient",
         "baseItem": "½ cup finely chopped onion",
-        "notes": [
-          "1/2 onion"
-        ]
+        "notes": ["1/2 onion"]
       },
       {
         "type": "ingredient",
         "baseItem": "¼ teaspoon dried thyme or 1 teaspoon fresh, chopped",
-        "notes": [
-          "also add 1/2 teaspoon fresh chopped sage"
-        ]
+        "notes": ["also add 1/2 teaspoon fresh chopped sage"]
       },
       {
         "type": "ingredient",
         "baseItem": "6 cups chicken or turkey broth/stock, I use low-sodium",
-        "notes": [
-          "use the turkey broth made from the roasted turkey carcass"
-        ]
+        "notes": ["use the turkey broth made from the roasted turkey carcass"]
       },
       {
         "type": "ingredient",
         "baseItem": "½ to ¾ cup brown rice or brown rice blend",
-        "notes": [
-          "I used 3/4 cup white rice"
-        ]
+        "notes": ["I used 3/4 cup white rice"]
       },
       {
         "type": "ingredient",
@@ -6662,9 +5374,7 @@
       {
         "type": "ingredient",
         "baseItem": "⅓ cup all-purpose flour",
-        "notes": [
-          "use only 3 tablespoons flour"
-        ]
+        "notes": ["use only 3 tablespoons flour"]
       },
       {
         "type": "instruction",
@@ -6683,21 +5393,10 @@
       "url": "https://www.eatingonadime.com/mexican-white-cheese-dip/#wprm-recipe-container-15071"
     },
     "metadata": {
-      "cuisines": [
-        "mexican"
-      ],
-      "tags": [
-        "quick",
-        "meatless",
-        "cheesy",
-        "comfort-food"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "proteins": [
-        "cheese"
-      ]
+      "cuisines": ["mexican"],
+      "tags": ["quick", "meatless", "cheesy", "comfort-food"],
+      "mealTypes": ["side"],
+      "proteins": ["cheese"]
     },
     "ingredients": [
       "1/2 pound white american cheese",
@@ -6726,9 +5425,7 @@
       {
         "type": "ingredient",
         "baseItem": "1/8 tsp cayenne pepper",
-        "notes": [
-          "skip this if using jalepeno"
-        ]
+        "notes": ["skip this if using jalepeno"]
       }
     ]
   },
@@ -6740,19 +5437,10 @@
       "url": "https://www.thespruceeats.com/tilapia-piccata-with-lemon-caper-sauce-1300567"
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["italian"],
+      "tags": ["quick"],
+      "proteins": ["seafood", "fish"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1/2 box thin spaghetti",
@@ -6782,30 +5470,22 @@
       {
         "type": "ingredient",
         "baseItem": "1/2 box thin spaghetti",
-        "notes": [
-          "Or only use 1/3 of the box if serving with garlic bread."
-        ]
+        "notes": ["Or only use 1/3 of the box if serving with garlic bread."]
       },
       {
         "type": "ingredient",
         "baseItem": "1 tablespoon finely chopped shallots (optional)",
-        "notes": [
-          "Definitely add shallots next time"
-        ]
+        "notes": ["Definitely add shallots next time"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 tablespoons fresh lemon juice",
-        "notes": [
-          "Also try a little crushed red pepper"
-        ]
+        "notes": ["Also try a little crushed red pepper"]
       },
       {
         "type": "instruction",
         "baseStep": "Raise the heat to medium-high and add the broth to the pan, stirring up any browned bits of flour. Add the shallots and cook for 1 to 2 minutes, or until shallots are softened.",
-        "notes": [
-          "Add the crushed red pepper here too."
-        ]
+        "notes": ["Add the crushed red pepper here too."]
       },
       {
         "type": "instruction",
@@ -6824,18 +5504,9 @@
       "url": "https://www.acouplecooks.com/tuna-burgers/"
     },
     "metadata": {
-      "tags": [
-        "quick",
-        "pantry"
-      ],
-      "mealTypes": [
-        "lunch",
-        "dinner"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ]
+      "tags": ["quick", "pantry"],
+      "mealTypes": ["lunch", "dinner"],
+      "proteins": ["seafood", "fish"]
     },
     "ingredients": [
       "3 5-ounce cans white meat tuna",
@@ -6861,51 +5532,37 @@
       {
         "type": "ingredient",
         "baseItem": "3 5-ounce cans white meat tuna",
-        "notes": [
-          "I used 1 12-ounce can tuna"
-        ]
+        "notes": ["I used 1 12-ounce can tuna"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 green onion, finely minced",
-        "notes": [
-          "Only put this in 2/3 of the mix"
-        ]
+        "notes": ["Only put this in 2/3 of the mix"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 ½ cups plain panko or coarse breadcrumbs (or gluten free breadcrumbs*)",
-        "notes": [
-          "1 1/4 cups panko"
-        ]
+        "notes": ["1 1/4 cups panko"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 tablespoons Dijon mustard",
-        "notes": [
-          "about 1 1/2 tablespoons dijon"
-        ]
+        "notes": ["about 1 1/2 tablespoons dijon"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 tablespoons mayonnaise",
-        "notes": [
-          "about 1 1/2 tablespoons mayo"
-        ]
+        "notes": ["about 1 1/2 tablespoons mayo"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 eggs",
-        "notes": [
-          "1 egg"
-        ]
+        "notes": ["1 egg"]
       },
       {
         "type": "ingredient",
         "baseItem": "1 recipe Chipotle Aioli, Truffle Aioli, Remoulade, or Tartar Sauce, for serving*",
-        "notes": [
-          "Sriracha mayo with a little avocado, top with cheese"
-        ]
+        "notes": ["Sriracha mayo with a little avocado, top with cheese"]
       },
       {
         "type": "instruction",
@@ -6924,18 +5581,9 @@
       "url": null
     },
     "metadata": {
-      "tags": [
-        "quick",
-        "pantry"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ],
-      "mealTypes": [
-        "lunch",
-        "dinner"
-      ]
+      "tags": ["quick", "pantry"],
+      "proteins": ["seafood", "fish"],
+      "mealTypes": ["lunch", "dinner"]
     },
     "ingredients": [
       "2 4-oz cans tuna in water, drained and flaked",
@@ -6965,16 +5613,12 @@
       {
         "type": "ingredient",
         "baseItem": "1/8 teaspoon tobasco",
-        "notes": [
-          "Could try more"
-        ]
+        "notes": ["Could try more"]
       },
       {
         "type": "instruction",
         "baseStep": "4. Put a patty on each bun. Top with your choice of mayonnaise, mustard, tartar sauce, pickles, sliced onions, lettuce, etc.",
-        "notes": [
-          "I did mayo, honey mustard, sliced onions, and pickles"
-        ]
+        "notes": ["I did mayo, honey mustard, sliced onions, and pickles"]
       }
     ]
   },
@@ -6986,15 +5630,9 @@
       "url": "https://www.culinaryhill.com/turkey-broth/"
     },
     "metadata": {
-      "dishTypes": [
-        "soup"
-      ],
-      "proteins": [
-        "turkey"
-      ],
-      "tags": [
-        "leftovers"
-      ]
+      "dishTypes": ["soup"],
+      "proteins": ["turkey"],
+      "tags": ["leftovers"]
     },
     "ingredients": [
       "1 roasted turkey carcass cut into pieces",
@@ -7021,9 +5659,7 @@
       {
         "type": "ingredient",
         "baseItem": "1 roasted turkey carcass cut into pieces",
-        "notes": [
-          "I also added the raw turkey neck and liver"
-        ]
+        "notes": ["I also added the raw turkey neck and liver"]
       },
       {
         "type": "ingredient",
@@ -7042,9 +5678,7 @@
       {
         "type": "instruction",
         "baseStep": "4. Simmer gently (bubbles barely break the surface at irregular intervals) until the turkey has released its flavor, at least 1 hour or up to 4 hours. The longer the broth simmers, the more flavor it will have.",
-        "notes": [
-          "I simmered for six hours"
-        ]
+        "notes": ["I simmered for six hours"]
       }
     ]
   },
@@ -7056,19 +5690,10 @@
       "url": "https://www.recipetineats.com/easy-yeast-bread-recipe-no-knead/"
     },
     "metadata": {
-      "dishTypes": [
-        "bread"
-      ],
-      "cookingMethods": [
-        "baked",
-        "dutch-oven"
-      ],
-      "mealTypes": [
-        "side"
-      ],
-      "tags": [
-        "pantry"
-      ]
+      "dishTypes": ["bread"],
+      "cookingMethods": ["baked", "dutch-oven"],
+      "mealTypes": ["side"],
+      "tags": ["pantry"]
     },
     "ingredients": [
       "3 cups (450g) flour , bread or plain/all purpose",
@@ -7101,9 +5726,7 @@
       {
         "type": "ingredient",
         "baseItem": "2 tsp cooking / kosher salt , NOT table salt",
-        "notes": [
-          "If table salt, use 1 1/4 teaspoon"
-        ]
+        "notes": ["If table salt, use 1 1/4 teaspoon"]
       }
     ]
   },
@@ -7115,21 +5738,11 @@
       "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/yogurt-marinated-grilled-chicken-shawarma-9961050"
     },
     "metadata": {
-      "cuisines": [
-        "middle-eastern"
-      ],
-      "cookingMethods": [
-        "grilled"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "proteins": [
-        "chicken"
-      ],
-      "mealTypes": [
-        "dinner"
-      ]
+      "cuisines": ["middle-eastern"],
+      "cookingMethods": ["grilled"],
+      "tags": ["quick"],
+      "proteins": ["chicken"],
+      "mealTypes": ["dinner"]
     },
     "ingredients": [
       "1/2 cup whole-milk yogurt",
@@ -7169,24 +5782,11 @@
       "url": null
     },
     "metadata": {
-      "cuisines": [
-        "italian"
-      ],
-      "dishTypes": [
-        "soup"
-      ],
-      "tags": [
-        "cheesy",
-        "comfort-food"
-      ],
-      "proteins": [
-        "pork"
-      ],
-      "mealTypes": [
-        "dinner",
-        "lunch", 
-        "side"
-      ]
+      "cuisines": ["italian"],
+      "dishTypes": ["soup"],
+      "tags": ["cheesy", "comfort-food"],
+      "proteins": ["pork"],
+      "mealTypes": ["dinner", "lunch", "side"]
     },
     "ingredients": [
       "4 slices of bacon",
@@ -7218,19 +5818,10 @@
       "url": "https://hugsandcookiesxoxo.com/peanut-butter-twix-bars/"
     },
     "metadata": {
-      "dishTypes": [
-        "sweet"
-      ],
-      "cookingMethods": [
-        "baked"
-      ],
-      "tags": [
-        "chocolate",
-        "pantry"
-      ],
-      "mealTypes": [
-        "dessert"
-      ]
+      "dishTypes": ["sweet"],
+      "cookingMethods": ["baked"],
+      "tags": ["chocolate", "pantry"],
+      "mealTypes": ["dessert"]
     },
     "ingredients": [
       "Crust:",
@@ -7280,25 +5871,16 @@
     "id": "honey-garlic-salmon",
     "title": "Honey Garlic Salmon",
     "servings": 2,
-    "source":{
+    "source": {
       "url": "https://www.recipetineats.com/honey-garlic-salmon-5-ingredients-15-minutes/#recipe"
     },
     "metadata": {
-      "cuisines": [
-        "japanese"
-      ],
-      "tags": [
-        "quick"
-      ],
-      "mealTypes": [
-        "dinner"
-      ],
-      "proteins": [
-        "seafood",
-        "fish"
-      ]
+      "cuisines": ["japanese"],
+      "tags": ["quick"],
+      "mealTypes": ["dinner"],
+      "proteins": ["seafood", "fish"]
     },
-    "ingredients":[
+    "ingredients": [
       "SAUCE",
       "4 tbsp honey",
       "2 tbsp soy sauce (all purpose or light soy sauce)",
@@ -7324,17 +5906,12 @@
       {
         "type": "ingredient",
         "baseItem": "1 tbsp white vinegar (or sub with any other vinegar except balsamic)",
-        "notes": [
-          "Apple cider vinegar works well",
-          "Should try rice vinegar"
-        ]
+        "notes": ["Apple cider vinegar works well", "Should try rice vinegar"]
       },
       {
         "type": "ingredient",
         "baseItem": "2 salmon or trout fillets, skinless (6oz / 200g each)",
-        "notes": [
-          "We used salmon mignons to great success"
-        ]
+        "notes": ["We used salmon mignons to great success"]
       },
       {
         "type": "ingredient",
