@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+}
+
+#recipe-list {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  border-right: 1px solid #ccc;
+}
+
+#recipe-list button {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+}
+
+#recipe-details {
+  flex: 1;
+  padding: 20px;
+}
+
+#recipe-details h1 {
+  font-size: 18;
+  font-family: "Georgia";
+  font-weight: bold;
+  text-align: left;
+}
+
+#recipe-details h2 {
+  font-size: 14;
+  font-family: "Courier";
+  font-weight: bold;
+  text-align: left;
+}
+
+#recipe-details p {
+  font-size: 12;
+  font-family: "Courier";
+  text-align: left;
+}
+
+#recipe-details ul {
+  padding: 20px;
+}
+
+#recipe-details ul li {
+  font-size: 12;
+  font-family: "Courier";
+  text-align: left;
+  list-style-type: disc;
+  list-style-position: inside;
+}
+
+#recipe-details ol {
+  padding: 20px;
+}
+
+#recipe-details ol li {
+  font-size: 12;
+  font-family: "Courier";
+  text-align: left;
+  list-style-type: decimal;
+  list-style-position: inside;
+}
