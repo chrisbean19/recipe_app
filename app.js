@@ -1,5 +1,6 @@
 const recipeList = document.getElementById("recipe-list");
 const recipeDetails = document.getElementById("recipe-details");
+const mobileQuery = window.matchMedia("(max-width: 768px)");
 
 async function loadRecipes() {
   const response = await fetch("./recipes/recipes.json");
@@ -19,6 +20,9 @@ function renderRecipeList(recipes) {
 }
 
 function showRecipe(recipe) {
+  if (mobileQuery.matches) {
+    recipeList.style.display = "none";
+  }
   recipeDetails.innerHTML = "";
   const recipeTitle = document.createElement("h1");
   recipeTitle.textContent = recipe.title;
