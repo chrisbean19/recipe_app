@@ -1,4 +1,5 @@
 const CACHE_NAME = "my-recipes-cache-v1";
+const DATA_CACHE_NAME = "my-recipes-data-v1";
 
 const PRECACHE_ASSETS = [
   "/",
@@ -8,6 +9,8 @@ const PRECACHE_ASSETS = [
   "/manifest.json",
   "/icons/icon_192.png",
 ];
+
+const DATA_URLS = ["/recipes/recipes.json"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -23,7 +26,7 @@ self.addEventListener("activate", (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key !== CACHE_NAME)
+            .filter((key) => key !== CACHE_NAME && key != DATA_CACHE_NAME)
             .map((key) => caches.delete(key)),
         ),
       ),
@@ -34,7 +37,25 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
 
-  // Navigation requests: Network-first, falling back to cached page if previously visited
+  // 1. Data files: Network-first, falling back to cached data when offline
+  if (DATA_URLS.includes(url.pathname)) {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200) {
+            const copy = response.clone();
+            caches
+              .open(DATA_CACHE_NAME)
+              .then((cache) => cache.put(event.request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(event.request)),
+    );
+    return;
+  }
+
+  // 2. Navigation requests: Network-first, falling back to cached page if previously visited
   if (event.request.mode === "navigate") {
     event.respondWith(
       fetch(event.request)
@@ -50,7 +71,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Static assets: Cache-first, falling back to network
+  // 3. Static assets: Cache-first, falling back to network
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
