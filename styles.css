@@ -6,25 +6,46 @@ body {
 #app {
   display: flex;
   height: 100vh;
+  overflow-y: auto;
 }
 
 #recipe-list {
   width: 300px;
   display: flex;
   flex-direction: column;
-  overflow-y: auto;
   border-right: 1px solid #ccc;
+}
+
+#recipe-details {
+  flex: 1;
+  padding: 20px;
+}
+
+@media (max-width: 767px) {
+  #app {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    overflow-y: visible;
+  }
+
+  #recipe-list {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ccc;
+  }
+
+  #recipe-details {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+  }
 }
 
 #recipe-list button {
   width: 100%;
   text-align: left;
   padding: 10px;
-}
-
-#recipe-details {
-  flex: 1;
-  padding: 20px;
 }
 
 #recipe-details h1 {
@@ -49,6 +70,7 @@ body {
 
 #recipe-details ul {
   font-family: "Courier";
+  font-size: 0.9rem;
   padding: 20px;
   list-style-type: disc;
   list-style-position: inside;

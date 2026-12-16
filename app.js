@@ -1,3 +1,4 @@
+const app = document.getElementById("app");
 const recipeList = document.getElementById("recipe-list");
 const recipeDetails = document.getElementById("recipe-details");
 const mobileQuery = window.matchMedia("(max-width: 768px)");
@@ -20,10 +21,26 @@ function renderRecipeList(recipes) {
 }
 
 function showRecipe(recipe) {
+  recipeDetails.style.display = "";
+  recipeDetails.innerHTML = "";
+  app.scrollTo({
+    top: 0,
+    behavior: "instant",
+  });
   if (mobileQuery.matches) {
     recipeList.style.display = "none";
+    const backButton = document.createElement("button");
+    backButton.textContent = "Back to recipe list";
+    backButton.addEventListener("click", () => {
+      recipeDetails.style.display = "none";
+      recipeList.style.display = "";
+      app.scrollTo({
+        top: 0,
+        behavior: "instant",
+      });
+    });
+    recipeDetails.appendChild(backButton);
   }
-  recipeDetails.innerHTML = "";
   const recipeTitle = document.createElement("h1");
   recipeTitle.textContent = recipe.title;
   recipeDetails.appendChild(recipeTitle);
