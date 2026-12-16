@@ -2,15 +2,15 @@ const CACHE_NAME = "my-recipes-cache-v1";
 const DATA_CACHE_NAME = "my-recipes-data-v1";
 
 const PRECACHE_ASSETS = [
-  "/",
-  "/index.html",
-  "/styles.css",
-  "/app.js",
-  "/manifest.json",
-  "/icons/icon_192.png",
+  "./",
+  "./index.html",
+  "./styles.css",
+  "./app.js",
+  "./manifest.json",
+  "./icons/icon_192.png",
 ];
 
-const DATA_URLS = ["/recipes/recipes.json"];
+const DATA_URLS = ["recipes/recipes.json"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -40,7 +40,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
 
   // 1. Data files: Network-first, falling back to cached data when offline
-  if (DATA_URLS.includes(url.pathname)) {
+  if (DATA_URLS.some((path) => url.pathname.endsWith(path))) {
     event.respondWith(
       fetch(event.request)
         .then((response) => {

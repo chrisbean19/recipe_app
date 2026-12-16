@@ -2,28 +2,28 @@
   "name": "My Recipes App",
   "short_name": "MyRecipes",
   "description": "A visualizer for all my stored and marked-up recipes, compatible with mobile and desktop.",
-  "id": "/?source=pwa",
-  "start_url": "/?source=pwa",
-  "scope": "/",
+  "id": "./?source=pwa",
+  "start_url": "./?source=pwa",
+  "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/icons/icon_192.png",
+      "src": "./icons/icon_192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon_512.png",
+      "src": "./icons/icon_512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/maskable_icon_512.png",
+      "src": "./icons/maskable_icon_512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
