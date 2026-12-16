@@ -37,6 +37,8 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
 
+  const url = new URL(event.request.url);
+
   // 1. Data files: Network-first, falling back to cached data when offline
   if (DATA_URLS.includes(url.pathname)) {
     event.respondWith(
