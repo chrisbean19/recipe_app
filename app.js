@@ -34,36 +34,98 @@ function showRecipe(recipe) {
   ingredientHeader.textContent = "INGREDIENTS";
   recipeDetails.appendChild(ingredientHeader);
 
-  const ingredients = document.createElement("p");
-  const ingredientList = document.createElement("ul");
-  for (ingredient of recipe.ingredients) {
-    console.log(ingredient);
-    const ingredientItem = document.createElement("li");
-    ingredientItem.textContent = ingredient;
-    ingredientList.appendChild(ingredientItem);
-  }
-  ingredients.appendChild(ingredientList);
-  recipeDetails.appendChild(ingredientList);
+  const iterations = recipe.iterations;
+  const ingredientIterations = iterations.filter(
+    (iteration) => iteration.type === "ingredient",
+  );
+  const instructionIterations = iterations.filter(
+    (iteration) => iteration.type == "instruction",
+  );
+
+  const ingredients = createIngredientsElement(
+    document,
+    recipe.ingredients,
+    ingredientIterations,
+  );
+  recipeDetails.appendChild(ingredients);
 
   const instructionHeader = document.createElement("h2");
   instructionHeader.textContent = "INSTRUCTIONS";
   recipeDetails.appendChild(instructionHeader);
 
-  const instructions = document.createElement("p");
-  const instructionList = document.createElement("ol");
-  for (instruction of recipe.instructions) {
-    console.log(instruction);
-    const instructionItem = document.createElement("li");
-    instructionItem.textContent = instruction;
-    instructionList.appendChild(instructionItem);
-  }
-  instructions.appendChild(instructionList);
-  recipeDetails.appendChild(instructionList);
+  const instructions = createInstructionsElement(
+    document,
+    recipe.instructions,
+    instructionIterations,
+  );
+  recipeDetails.appendChild(instructions);
 
   const origURL = document.createElement("a");
   origURL.textContent = "Original link here";
   origURL.href = recipe.source.url;
   recipeDetails.appendChild(origURL);
+}
+
+function createIngredientsElement(document, ingredients, ingredientIterations) {
+  const ingredientParagraph = document.createElement("p");
+  const ingredientList = document.createElement("ul");
+  for (ingredient of ingredients) {
+    console.log(ingredient);
+    const ingredientItem = document.createElement("li");
+    ingredientItem.textContent = ingredient;
+    ingredientList.appendChild(ingredientItem);
+    if (ingredientIterations.some((item) => item.baseItem === ingredient)) {
+      const ingredientNoteList = document.createElement("ul");
+      ingredientNoteList.classList.add("iteration-notes");
+      const allMatches = ingredientIterations.filter(
+        (item) => item.baseItem === ingredient,
+      );
+      console.log(`found ${allMatches.length} notes on ${ingredient}`);
+      for (match of allMatches) {
+        const ingredientNote = document.createElement("li");
+        ingredientNote.textContent = match.notes;
+        ingredientNoteList.appendChild(ingredientNote);
+      }
+      ingredientItem.appendChild(ingredientNoteList);
+    }
+    ingredientList.appendChild(ingredientItem);
+  }
+  ingredientParagraph.appendChild(ingredientList);
+  return ingredientParagraph;
+}
+
+function createInstructionsElement(
+  document,
+  instructions,
+  instructionIterations,
+) {
+  const instructionParagraph = document.createElement("p");
+  const instructionList = document.createElement("ol");
+  for (instruction of instructions) {
+    const strippedInstruction = /^\d/.test(instruction)
+      ? instruction.replace(/^\s*\d+\.\s*/, "")
+      : instruction;
+    console.log(strippedInstruction);
+    const instructionItem = document.createElement("li");
+    instructionItem.textContent = strippedInstruction;
+    if (instructionIterations.some((item) => item.baseStep === instruction)) {
+      const instructionNoteList = document.createElement("ol");
+      instructionNoteList.classList.add("iteration-notes");
+      const allMatches = instructionIterations.filter(
+        (item) => item.baseStep === instruction,
+      );
+      console.log(`found ${allMatches.length} notes on ${strippedInstruction}`);
+      for (match of allMatches) {
+        const instructionNote = document.createElement("li");
+        instructionNote.textContent = match.notes;
+        instructionNoteList.appendChild(instructionNote);
+      }
+      instructionItem.appendChild(instructionNoteList);
+    }
+    instructionList.appendChild(instructionItem);
+  }
+  instructionParagraph.appendChild(instructionList);
+  return instructionParagraph;
 }
 
 async function main() {
