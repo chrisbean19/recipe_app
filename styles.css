@@ -6,19 +6,20 @@ body {
 #app {
   display: flex;
   height: 100vh;
-  overflow-y: auto;
 }
 
 #recipe-list {
   width: 300px;
   display: flex;
   flex-direction: column;
+  overflow-y: auto;
   border-right: 1px solid #ccc;
 }
 
 #recipe-details {
   flex: 1;
   padding: 20px;
+  overflow-y: auto;
 }
 
 @media (max-width: 767px) {
@@ -26,19 +27,20 @@ body {
     flex-direction: column;
     height: auto;
     min-height: 100vh;
-    overflow-y: visible;
   }
 
   #recipe-list {
     width: 100%;
     border-right: none;
     border-bottom: 1px solid #ccc;
+    overflow-y: visible;
   }
 
   #recipe-details {
     width: 100%;
     box-sizing: border-box;
     padding: 15px;
+    overflow-y: visible;
   }
 }
 
