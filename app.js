@@ -1,7 +1,9 @@
 const app = document.getElementById("app");
+const recipeSidebar = document.getElementById("recipe-sidebar");
 const recipeList = document.getElementById("recipe-list");
 const recipeDetails = document.getElementById("recipe-details");
 const mobileQuery = window.matchMedia("(max-width: 768px)");
+const searchInput = document.getElementById("recipe-search");
 
 async function loadRecipes() {
   const response = await fetch("./recipes/recipes.json");
@@ -10,6 +12,8 @@ async function loadRecipes() {
 }
 
 function renderRecipeList(recipes) {
+  recipeList.replaceChildren();
+
   for (const recipe of recipes) {
     const button = document.createElement("button");
     button.textContent = recipe.title;
@@ -20,21 +24,29 @@ function renderRecipeList(recipes) {
   }
 }
 
+function searchRecipes(recipes, query) {
+  const searchTerm = query.toLowerCase().trim();
+
+  return recipes.filter((recipe) =>
+    recipe.title.toLowerCase().includes(searchTerm),
+  );
+}
+
 function showRecipe(recipe) {
   recipeDetails.style.display = "";
   recipeDetails.innerHTML = "";
-  app.scrollTo({
+  recipeDetails.scrollTo({
     top: 0,
     behavior: "instant",
   });
   if (mobileQuery.matches) {
-    recipeList.style.display = "none";
+    recipeSidebar.style.display = "none";
     const backButton = document.createElement("button");
     backButton.textContent = "Back to recipe list";
     backButton.addEventListener("click", () => {
       recipeDetails.style.display = "none";
-      recipeList.style.display = "";
-      app.scrollTo({
+      recipeSidebar.style.display = "";
+      recipeList.scrollTo({
         top: 0,
         behavior: "instant",
       });
@@ -82,8 +94,10 @@ function showRecipe(recipe) {
   recipeDetails.appendChild(instructions);
 
   const origURL = document.createElement("a");
-  origURL.textContent = "Original link here";
+  origURL.textContent = "See the original recipe";
   origURL.href = recipe.source.url;
+  origURL.target = "_blank";
+  origURL.rel = "noopener noreferrer";
   recipeDetails.appendChild(origURL);
 }
 
@@ -167,6 +181,11 @@ async function main() {
   console.log("Loaded recipes: ", recipes.length);
 
   renderRecipeList(recipes);
+
+  searchInput.addEventListener("input", () => {
+    const filteredRecipes = searchRecipes(recipes, searchInput.value);
+    renderRecipeList(filteredRecipes);
+  });
 }
 
 main();
