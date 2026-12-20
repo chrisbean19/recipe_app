@@ -1,4 +1,4 @@
-const CACHE_NAME = "my-recipes-cache-v2";
+const CACHE_NAME = "my-recipes-cache-v3";
 const DATA_CACHE_NAME = "my-recipes-data-v1";
 
 const PRECACHE_ASSETS = [
@@ -39,21 +39,49 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(event.request.url);
 
-  // 1. Data files: Network-first, falling back to cached data when offline
+  // 1. Recipe database: Stale-while-revalidate
   if (DATA_URLS.some((path) => url.pathname.endsWith(path))) {
     event.respondWith(
-      fetch(event.request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches
-              .open(DATA_CACHE_NAME)
-              .then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => caches.match(event.request)),
+      (async () => {
+        const cache = await caches.open(DATA_CACHE_NAME);
+
+        // Check for an existing cached response
+        const cachedResponse = await cache.match(event.request);
+
+        // Request the latest database
+        const networkPromise = fetch(event.request)
+          .then(async (response) => {
+            if (response.ok) {
+              await cache.put(event.request, response.clone());
+            }
+
+            return response;
+          })
+          .catch((error) => {
+            console.log("Recipe database update failed:", error);
+            return null;
+          });
+
+        // If cached, return immediately and update in the background
+        if (cachedResponse) {
+          event.waitUntil(networkPromise);
+          return cachedResponse;
+        }
+
+        // Otherwise, wait for the network
+        const networkResponse = await networkPromise;
+
+        if (networkResponse) {
+          return networkResponse;
+        }
+
+        return new Response("Recipe database unavailable", {
+          status: 503,
+          statusText: "Service Unavailable",
+        });
+      })(),
     );
+
     return;
   }
 

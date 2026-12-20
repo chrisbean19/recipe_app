@@ -8,6 +8,10 @@ const searchInput = document.getElementById("recipe-search");
 async function loadRecipes() {
   const response = await fetch("./recipes/recipes.json");
 
+  if (!response.ok) {
+    throw new Error(`Failed to load recipes: ${response.status}`);
+  }
+
   return await response.json();
 }
 
@@ -26,10 +30,42 @@ function renderRecipeList(recipes) {
 
 function searchRecipes(recipes, query) {
   const searchTerm = query.toLowerCase().trim();
-
-  return recipes.filter((recipe) =>
+  const titleMatches = recipes.filter((recipe) =>
     recipe.title.toLowerCase().includes(searchTerm),
   );
+  const metadataMatches = searchRecipeMetadata(recipes, searchTerm);
+  console.log(metadataMatches);
+  const merged = [...new Set([...titleMatches, ...metadataMatches])];
+  //   console.log("search output: ", merged);
+  return merged;
+}
+
+function searchRecipeMetadata(recipes, searchTerm) {
+  const matches = [];
+  for (recipe of recipes) {
+    const metadata = recipe.metadata;
+    if (
+      metadata.cuisines?.some((item) =>
+        item.toLowerCase().includes(searchTerm),
+      ) ||
+      metadata.tags?.some((item) => item.toLowerCase().includes(searchTerm)) ||
+      metadata.mealTypes?.some((item) =>
+        item.toLowerCase().includes(searchTerm),
+      ) ||
+      metadata.dishTypes?.some((item) =>
+        item.toLowerCase().includes(searchTerm),
+      ) ||
+      metadata.proteins?.some((item) =>
+        item.toLowerCase().includes(searchTerm),
+      ) ||
+      metadata.cookingMethods?.some((item) =>
+        item.toLowerCase().includes(searchTerm),
+      )
+    ) {
+      matches.push(recipe);
+    }
+  }
+  return matches;
 }
 
 function showRecipe(recipe) {
@@ -174,7 +210,10 @@ async function main() {
         );
     });
   }
+
+  console.time("Load recipes");
   const recipes = await loadRecipes();
+  console.timeEnd("Load recipes");
 
   recipes.sort((a, b) => a.title.localeCompare(b.title));
 
