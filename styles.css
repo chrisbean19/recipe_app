@@ -65,6 +65,20 @@ body {
   }
 }
 
+#filter-button {
+  width: 100%;
+  height: 1.5em;
+  text-align: left;
+  padding: 2px;
+  color: #01015b;
+}
+
+#filters select {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+}
+
 #recipe-list button {
   width: 100%;
   text-align: left;

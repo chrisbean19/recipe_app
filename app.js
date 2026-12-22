@@ -4,6 +4,102 @@ const recipeList = document.getElementById("recipe-list");
 const recipeDetails = document.getElementById("recipe-details");
 const mobileQuery = window.matchMedia("(max-width: 768px)");
 const searchInput = document.getElementById("recipe-search");
+const filterButton = document.getElementById("filter-button");
+
+var recipes = [];
+var filteredRecipes = [];
+
+const allMetadataOptions = {
+  cuisines: [
+    "middle-eastern",
+    "american",
+    "chinese",
+    "italian",
+    "german",
+    "mexican",
+    "indian",
+    "caribbean",
+    "irish",
+    "thai",
+    "southern",
+    "greek",
+    "british",
+    "filipino",
+    "japanese",
+    "hawaiian",
+    "mediterranean",
+    "vietnamese",
+    "african",
+    "tex-mex",
+    "spanish",
+  ],
+  tags: [
+    "tea",
+    "healthy",
+    "meatless",
+    "comfort-food",
+    "cheesy",
+    "quick",
+    "holiday",
+    "alcohol",
+    "chocolate",
+    "leftovers",
+    "pantry",
+  ],
+  proteins: [
+    "beans",
+    "fish",
+    "seafood",
+    "cheese",
+    "pork",
+    "beef",
+    "chicken",
+    "ground-turkey",
+    "meat-substitute",
+    "turkey-sausage",
+    "egg",
+    "ground-beef",
+    "nuts",
+    "turkey",
+  ],
+  mealTypes: [
+    "breakfast",
+    "dinner",
+    "side",
+    "lunch",
+    "condiment",
+    "dessert",
+    "brunch",
+  ],
+  dishTypes: [
+    "smoothie",
+    "beverages",
+    "pasta",
+    "sandwich",
+    "sweet",
+    "bread",
+    "tacos",
+    "curry",
+    "vegetable",
+    "soup",
+    "stew",
+    "chili",
+  ],
+  cookingMethods: [
+    "blender",
+    "air-fryer",
+    "food-processor",
+    "baked",
+    "sheet-pan",
+    "steam",
+    "crockpot",
+    "deep-fried",
+    "wok",
+    "grilled",
+    "dutch-oven",
+    "cast-iron-skillet",
+  ],
+};
 
 async function loadRecipes() {
   const response = await fetch("./recipes/recipes.json");
@@ -33,14 +129,14 @@ function searchRecipes(recipes, query) {
   const titleMatches = recipes.filter((recipe) =>
     recipe.title.toLowerCase().includes(searchTerm),
   );
-  const metadataMatches = searchRecipeMetadata(recipes, searchTerm);
+  const metadataMatches = searchRecipeAllMetadata(recipes, searchTerm);
   console.log(metadataMatches);
   const merged = [...new Set([...titleMatches, ...metadataMatches])];
   //   console.log("search output: ", merged);
   return merged;
 }
 
-function searchRecipeMetadata(recipes, searchTerm) {
+function searchRecipeAllMetadata(recipes, searchTerm) {
   const matches = [];
   for (recipe of recipes) {
     const metadata = recipe.metadata;
@@ -59,6 +155,20 @@ function searchRecipeMetadata(recipes, searchTerm) {
         item.toLowerCase().includes(searchTerm),
       ) ||
       metadata.cookingMethods?.some((item) =>
+        item.toLowerCase().includes(searchTerm),
+      )
+    ) {
+      matches.push(recipe);
+    }
+  }
+  return matches;
+}
+
+function searchRecipeMetadata(recipes, searchTerm, field) {
+  const matches = [];
+  for (recipe of recipes) {
+    if (
+      recipe.metadata[field]?.some((item) =>
         item.toLowerCase().includes(searchTerm),
       )
     ) {
@@ -199,6 +309,31 @@ function createInstructionsElement(
   return instructionParagraph;
 }
 
+function createFiltersDropdownCallback(field) {
+  const dropdown = document.createElement("select");
+  dropdown.classList.add("filters");
+  dropdown.id = `select-${field}`;
+  const defaultOption = new Option(`Select ${field}`, "", true, true);
+  defaultOption.disabled = true;
+  defaultOption.hidden = true;
+  dropdown.prepend(defaultOption);
+  allMetadataOptions[field].forEach((item) => {
+    const option = document.createElement("option");
+    option.textContent = item;
+    dropdown.appendChild(option);
+  });
+  dropdown.addEventListener("change", (e) => {
+    console.log("Selected:", e.target.value);
+    filteredRecipes = searchRecipeMetadata(
+      filteredRecipes,
+      e.target.value,
+      field,
+    );
+    renderRecipeList(filteredRecipes);
+  });
+  searchInput.after(dropdown);
+}
+
 async function main() {
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
@@ -211,18 +346,52 @@ async function main() {
     });
   }
 
-  console.time("Load recipes");
-  const recipes = await loadRecipes();
-  console.timeEnd("Load recipes");
-
+  recipes = await loadRecipes();
   recipes.sort((a, b) => a.title.localeCompare(b.title));
+  filteredRecipes = recipes;
 
   console.log("Loaded recipes: ", recipes.length);
+
+  filterButton.addEventListener("click", () => {
+    filterButton.style.display = "none";
+
+    const closeFiltersButton = document.createElement("button");
+    const clearFiltersButton = document.createElement("button");
+
+    closeFiltersButton.classList.add("filter-button");
+    closeFiltersButton.textContent = "Close Filter Edit View";
+    closeFiltersButton.addEventListener("click", () => {
+      closeFiltersButton.style.display = "none";
+      clearFiltersButton.style.display = "none";
+      for (const field of Object.keys(allMetadataOptions)) {
+        const dropdown = document.getElementById(`select-${field}`);
+        dropdown.style.display = "none";
+      }
+      filterButton.style.display = "";
+    });
+    searchInput.after(closeFiltersButton);
+
+    for (const field of Object.keys(allMetadataOptions)) {
+      createFiltersDropdownCallback(field);
+    }
+
+    clearFiltersButton.classList.add("filter-button");
+    clearFiltersButton.textContent = "Clear Filters";
+    clearFiltersButton.addEventListener("click", () => {
+      for (const field of Object.keys(allMetadataOptions)) {
+        const dropdown = document.getElementById(`select-${field}`);
+        dropdown.selectedIndex = 0;
+      }
+      filteredRecipes = recipes;
+      renderRecipeList(recipes);
+    });
+    searchInput.after(clearFiltersButton);
+  });
 
   renderRecipeList(recipes);
 
   searchInput.addEventListener("input", () => {
-    const filteredRecipes = searchRecipes(recipes, searchInput.value);
+    filteredRecipes = searchRecipes(filteredRecipes, searchInput.value);
     renderRecipeList(filteredRecipes);
   });
 }
