@@ -1,5 +1,5 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.19";
+const APP_VERSION = "1.0.20";
 console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
@@ -482,6 +482,12 @@ async function main() {
           console.log("Service worker registered:", registration.scope);
 
           function showUpdateNotification() {
+            console.log("Checking for update notification");
+            console.log("Waiting worker: ", registration.waiting);
+            console.log(
+              "Current controller: ",
+              navigator.serviceWorker.controller,
+            );
             if (registration.waiting && navigator.serviceWorker.controller) {
               waitingWorker = registration.waiting;
               updateBanner.hidden = false;
