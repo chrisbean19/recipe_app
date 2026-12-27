@@ -1,3 +1,4 @@
+console.time("App initialization");
 const app = document.getElementById("app");
 const recipeSidebar = document.getElementById("recipe-sidebar");
 const recipeList = document.getElementById("recipe-list");
@@ -504,6 +505,7 @@ async function main() {
   });
 
   renderRecipeList(recipes);
+  console.timeEnd("App initialization");
 
   searchInput.addEventListener("input", () => {
     filteredRecipes = searchRecipes(filteredRecipes, searchInput.value);
