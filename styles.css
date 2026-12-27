@@ -85,28 +85,113 @@ body {
   padding: 10px;
 }
 
+.controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 1rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 0.95rem;
+}
+
+.back-button {
+  padding: 2px;
+  display: inline-flex;
+}
+
+.wake-lock-wrapper {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.wake-lock-switch {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+/* Sliding thumb */
+.wake-lock-switch::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+}
+
+/* Active ("ON") state */
+.wake-lock-switch[aria-checked="true"] {
+  background-color: #2563eb;
+}
+
+.wake-lock-switch[aria-checked="true"]::before {
+  transform: translateX(22px);
+}
+
+/* Keyboard focus ring */
+.wake-lock-switch:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Unsupported / disabled state */
+.wake-lock-switch:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 #recipe-details h1 {
   font-size: 1.5rem;
-  font-family: "Georgia";
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
   font-weight: bold;
   text-align: left;
 }
 
 #recipe-details h2 {
   font-size: 1.2rem;
-  font-family: "Georgia";
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
   font-weight: bold;
   text-align: left;
 }
 
 #recipe-details p {
   font-size: 1rem;
-  font-family: "Georgia";
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
   text-align: left;
 }
 
 #recipe-details ul {
-  font-family: "Courier";
+  font-family:
+    system-ui,
+    -apple-system,
+    serif;
   font-size: 0.9rem;
   padding: 20px;
   list-style-type: disc;
@@ -114,7 +199,10 @@ body {
 }
 
 #recipe-details ol {
-  font-family: "Georgia";
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
   padding: 20px;
   list-style-type: decimal;
   list-style-position: inside;
@@ -129,10 +217,13 @@ body {
 }
 
 #recipe-details ol.iteration-notes {
-  font-family: "Courier";
+  font-family:
+    system-ui,
+    -apple-system,
+    serif;
   list-style-type: lower-alpha;
 }
 
 #recipe-details ul.iteration-notes {
-  list-style-type: none;
+  list-style-type: "- ";
 }

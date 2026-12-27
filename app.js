@@ -178,6 +178,100 @@ function searchRecipeMetadata(recipes, searchTerm, field) {
   return matches;
 }
 
+function initWakeLockToggle(container = document.body) {
+  let wakeLock = null;
+  let isWakeLockEnabled = false;
+
+  // 1. Create wrapper, label, and switch button
+  const wrapper = document.createElement("div");
+  wrapper.className = "wake-lock-wrapper";
+
+  const label = document.createElement("span");
+  label.id = "wake-lock-label";
+  label.textContent = "Keep Screen On";
+
+  const toggleSwitch = document.createElement("button");
+  toggleSwitch.id = "wake-lock-toggle";
+  toggleSwitch.className = "wake-lock-switch";
+  toggleSwitch.type = "button";
+  toggleSwitch.setAttribute("role", "switch");
+  toggleSwitch.setAttribute("aria-checked", "false");
+  toggleSwitch.setAttribute("aria-labelledby", "wake-lock-label");
+
+  wrapper.append(label, toggleSwitch);
+
+  // 2. Handle unsupported browsers
+  if (!("wakeLock" in navigator)) {
+    toggleSwitch.disabled = true;
+    label.textContent = "Keep Screen On (Not Supported)";
+    container.appendChild(wrapper);
+    return wrapper;
+  }
+
+  function updateSwitchUI(active) {
+    toggleSwitch.setAttribute("aria-checked", String(active));
+  }
+
+  async function enableWakeLock() {
+    try {
+      wakeLock = await navigator.wakeLock.request("screen");
+      isWakeLockEnabled = true;
+      updateSwitchUI(true);
+
+      wakeLock.addEventListener("release", () => {
+        wakeLock = null;
+        if (!isWakeLockEnabled) {
+          updateSwitchUI(false);
+        }
+      });
+    } catch (err) {
+      isWakeLockEnabled = false;
+      updateSwitchUI(false);
+      console.error(`Wake lock failed: ${err.name} - ${err.message}`);
+    }
+  }
+
+  async function disableWakeLock() {
+    isWakeLockEnabled = false;
+    if (wakeLock !== null) {
+      await wakeLock.release();
+      wakeLock = null;
+    }
+    updateSwitchUI(false);
+  }
+
+  // 3. Toggle on click (also allow clicking the text label)
+  toggleSwitch.addEventListener("click", async () => {
+    if (isWakeLockEnabled) {
+      await disableWakeLock();
+    } else {
+      await enableWakeLock();
+    }
+  });
+
+  label.style.cursor = "pointer";
+  label.addEventListener("click", () => toggleSwitch.click());
+
+  // 4. Reacquire when returning to the tab
+  document.addEventListener("visibilitychange", async () => {
+    if (isWakeLockEnabled && document.visibilityState === "visible") {
+      await enableWakeLock();
+    }
+  });
+
+  container.appendChild(wrapper);
+  return wrapper;
+}
+
+async function disableWakeLockAndHide() {
+  isWakeLockEnabled = false;
+  if (wakeLock !== null) {
+    await wakeLock.release();
+    wakeLock = null;
+  }
+  // The toggle is hidden as part of the panel, no need to hide it separately
+}
+
 function showRecipe(recipe) {
   recipeDetails.style.display = "";
   recipeDetails.innerHTML = "";
@@ -185,11 +279,14 @@ function showRecipe(recipe) {
     top: 0,
     behavior: "instant",
   });
+  const controlsRow = document.createElement("div");
+  controlsRow.className = "controls-row";
   if (mobileQuery.matches) {
     recipeSidebar.style.display = "none";
     const backButton = document.createElement("button");
     backButton.textContent = "Back to recipe list";
     backButton.addEventListener("click", () => {
+      disableWakeLockAndHide();
       recipeDetails.style.display = "none";
       recipeSidebar.style.display = "";
       recipeList.scrollTo({
@@ -197,8 +294,10 @@ function showRecipe(recipe) {
         behavior: "instant",
       });
     });
-    recipeDetails.appendChild(backButton);
+    controlsRow.appendChild(backButton);
   }
+  initWakeLockToggle(controlsRow);
+  recipeDetails.appendChild(controlsRow);
   const recipeTitle = document.createElement("h1");
   recipeTitle.textContent = recipe.title;
   recipeDetails.appendChild(recipeTitle);
