@@ -1,5 +1,5 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.22";
+const APP_VERSION = "1.0.23";
 console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
