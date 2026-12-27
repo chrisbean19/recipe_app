@@ -1,4 +1,4 @@
-const CACHE_NAME = "my-recipes-cache-v11";
+const CACHE_NAME = "my-recipes-cache-v12";
 const DATA_CACHE_NAME = "my-recipes-data-v1";
 
 const PRECACHE_ASSETS = [

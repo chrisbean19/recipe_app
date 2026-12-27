@@ -439,11 +439,13 @@ async function main() {
     window.addEventListener("load", () => {
       navigator.serviceWorker
         .register("./service-worker.js")
-        .then((registration) => {
+        .then(async (registration) => {
           console.log("Service worker registered:", registration.scope);
 
           registration.addEventListener("updatefound", () => {
-            console.time("Service worker update");
+            const startTime = performance.now();
+
+            console.log("Service worker update found");
 
             const newWorker = registration.installing;
 
@@ -451,16 +453,40 @@ async function main() {
               console.log("Service worker state:", newWorker.state);
 
               if (newWorker.state === "activated") {
-                console.timeEnd("Service worker update");
+                console.log(
+                  "Service worker update duration:",
+                  performance.now() - startTime,
+                  "ms",
+                );
               }
             });
           });
-        })
-        .catch((err) => {
-          console.error("Service worker registration failed:", err);
+
+          console.time("Service worker update check");
+
+          await registration.update();
+
+          console.timeEnd("Service worker update check");
         });
     });
   }
+
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    console.log("New service worker is now controlling this page");
+    // const updateBanner = document.getElementById("update-banner");
+
+    // updateBanner.style.display = "block";
+  });
+
+  //   const updateBanner = document.createElement("div");
+  //   updateBanner.classList.add("update");
+  //   updateBanner.id = "update-banner";
+  //   updateBanner.textContent = "A new version of Recipe Book is available.";
+  //   const updateButton = document.createElement("button");
+  //   updateButton.textContent = "Refresh to update";
+  //   updateButton.addEventListener("click", () => {
+  //     window.location.reload();
+  //   });
 
   recipes = await loadRecipes();
   recipes.sort((a, b) => a.title.localeCompare(b.title));
