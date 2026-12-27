@@ -1,6 +1,6 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.14";
-console.log("Application version:", APP_VERSION);
+const APP_VERSION = "1.0.15";
+console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
 const recipeSidebar = document.getElementById("recipe-sidebar");
@@ -438,12 +438,15 @@ function createFiltersDropdownCallback(field) {
 
 async function main() {
   if ("serviceWorker" in navigator) {
+    const hadController = !!navigator.serviceWorker.controller;
     let refreshing = false;
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (refreshing) return;
+      if (refreshing || !hadController) return;
 
       refreshing = true;
-      console.log("New service worker activated. Reloading app...");
+      console.log(
+        `Controller changed in app version ${APP_VERSION}. Reloading...`,
+      );
       window.location.reload();
       // const updateBanner = document.getElementById("update-banner");
 
