@@ -150,11 +150,6 @@
       },
       {
         "type": "ingredient",
-        "baseItem": "3 tablespoons butter or margarine",
-        "notes": []
-      },
-      {
-        "type": "ingredient",
         "baseItem": "1 cup milk not skim",
         "notes": ["Use heavy cream"]
       },
@@ -3179,7 +3174,7 @@
       },
       {
         "type": "instruction",
-        "baseItem": "5. Peel, cut, and core the apple, store in salt water to stop browning",
+        "baseStep": "5. Peel, cut, and core the apple, store in salt water to stop browning",
         "notes": ["This time not peeling the apple"]
       },
       {
