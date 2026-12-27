@@ -1,4 +1,4 @@
-const CACHE_NAME = "my-recipes-cache-v12";
+const CACHE_NAME = "my-recipes-cache-v13";
 const DATA_CACHE_NAME = "my-recipes-data-v1";
 
 const PRECACHE_ASSETS = [
@@ -14,9 +14,11 @@ const DATA_URLS = ["recipes/recipes.json"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_ASSETS)),
+    caches
+      .open(CACHE_NAME)
+      .then((cache) => cache.addAll(PRECACHE_ASSETS))
+      .then(() => self.skipWaiting()),
   );
-  self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
@@ -29,9 +31,9 @@ self.addEventListener("activate", (event) => {
             .filter((key) => key !== CACHE_NAME && key != DATA_CACHE_NAME)
             .map((key) => caches.delete(key)),
         ),
-      ),
+      )
+      .then(() => self.clients.claim()),
   );
-  self.clients.claim();
 });
 
 self.addEventListener("fetch", (event) => {

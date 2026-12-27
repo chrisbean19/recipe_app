@@ -1,4 +1,7 @@
 console.time("App initialization");
+const APP_VERSION = "1.0.13";
+console.log("Application version:", APP_VERSION);
+
 const app = document.getElementById("app");
 const recipeSidebar = document.getElementById("recipe-sidebar");
 const recipeList = document.getElementById("recipe-list");
@@ -9,6 +12,8 @@ const filterButton = document.getElementById("filter-button");
 
 var recipes = [];
 var filteredRecipes = [];
+var wakeLock = null;
+var isWakeLockEnabled = false;
 
 const allMetadataOptions = {
   cuisines: [
@@ -180,9 +185,6 @@ function searchRecipeMetadata(recipes, searchTerm, field) {
 }
 
 function initWakeLockToggle(container = document.body) {
-  let wakeLock = null;
-  let isWakeLockEnabled = false;
-
   // 1. Create wrapper, label, and switch button
   const wrapper = document.createElement("div");
   wrapper.className = "wake-lock-wrapper";
@@ -436,6 +438,17 @@ function createFiltersDropdownCallback(field) {
 
 async function main() {
   if ("serviceWorker" in navigator) {
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (refreshing) return;
+
+      refreshing = true;
+      console.log("New service worker activated. Reloading app...");
+      window.location.reload();
+      // const updateBanner = document.getElementById("update-banner");
+
+      // updateBanner.style.display = "block";
+    });
     window.addEventListener("load", () => {
       navigator.serviceWorker
         .register("./service-worker.js")
@@ -470,13 +483,6 @@ async function main() {
         });
     });
   }
-
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    console.log("New service worker is now controlling this page");
-    // const updateBanner = document.getElementById("update-banner");
-
-    // updateBanner.style.display = "block";
-  });
 
   //   const updateBanner = document.createElement("div");
   //   updateBanner.classList.add("update");
