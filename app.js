@@ -1,5 +1,5 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.21";
+const APP_VERSION = "1.0.22";
 console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
@@ -501,7 +501,7 @@ function registerServiceWorker() {
 
     window.addEventListener("load", () => {
       navigator.serviceWorker
-        .register("./service-worker.js")
+        .register("./service-worker.js", { updateViaCache: "none" })
         .then(async (registration) => {
           console.log("Service worker registered:", registration.scope);
 
