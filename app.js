@@ -5,6 +5,7 @@ const recipeDetails = document.getElementById("recipe-details");
 const mobileQuery = window.matchMedia("(max-width: 768px)");
 const searchInput = document.getElementById("recipe-search");
 const filterButton = document.getElementById("filter-button");
+const loadingScreen = document.getElementById("loading");
 
 var recipes = [];
 var filteredRecipes = [];
@@ -434,23 +435,56 @@ function createFiltersDropdownCallback(field) {
 }
 
 async function main() {
+  // 1. Register service worker
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
       navigator.serviceWorker
         .register("./service-worker.js")
-        .then((reg) => console.log("Service worker registered:", reg.scope))
-        .catch((err) =>
-          console.error("Service worker registration failed:", err),
-        );
+        .then((registration) => {
+          console.log("Service worker registered:", registration.scope);
+
+          registration.addEventListener("updatefound", () => {
+            console.time("Service worker update");
+
+            const newWorker = registration.installing;
+
+            newWorker.addEventListener("statechange", () => {
+              console.log("Service worker state:", newWorker.state);
+
+              if (newWorker.state === "activated") {
+                console.timeEnd("Service worker update");
+              }
+            });
+          });
+        })
+        .catch((err) => {
+          console.error("Service worker registration failed:", err);
+        });
     });
   }
 
-  recipes = await loadRecipes();
-  recipes.sort((a, b) => a.title.localeCompare(b.title));
-  filteredRecipes = recipes;
+  // 2. Show loading screen
+  loadingScreen.style.display = "block";
 
-  console.log("Loaded recipes: ", recipes.length);
+  // 3. Load recipes
+  try {
+    recipes = await loadRecipes();
+    recipes.sort((a, b) => a.title.localeCompare(b.title));
+    filteredRecipes = recipes;
 
+    console.log("Loaded recipes: ", recipes.length);
+
+    renderRecipeList(recipes);
+  } catch (error) {
+    console.error("Failed to load recipes: ", error);
+    recipeDetails.textContent = "Unable to load recipes";
+    return;
+  } finally {
+    // 4. Hide loading screen
+    loadingScreen.style.display = "none";
+  }
+
+  // 5. Initialize search and filter
   filterButton.addEventListener("click", () => {
     filterButton.style.display = "none";
 
@@ -486,8 +520,6 @@ async function main() {
     });
     searchInput.after(clearFiltersButton);
   });
-
-  renderRecipeList(recipes);
 
   searchInput.addEventListener("input", () => {
     filteredRecipes = searchRecipes(filteredRecipes, searchInput.value);
