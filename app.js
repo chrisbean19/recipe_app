@@ -1,5 +1,5 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.20";
+const APP_VERSION = "1.0.21";
 console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
@@ -277,72 +277,137 @@ async function disableWakeLockAndHide() {
   // The toggle is hidden as part of the panel, no need to hide it separately
 }
 
-function showRecipe(recipe) {
-  recipeDetails.style.display = "";
-  recipeDetails.innerHTML = "";
-  recipeDetails.scrollTo({
-    top: 0,
-    behavior: "instant",
-  });
-  const controlsRow = document.createElement("div");
-  controlsRow.className = "controls-row";
-  if (mobileQuery.matches) {
-    recipeSidebar.style.display = "none";
-    const backButton = document.createElement("button");
-    backButton.textContent = "Back to recipe list";
-    backButton.addEventListener("click", () => {
-      disableWakeLockAndHide();
-      recipeDetails.style.display = "none";
-      recipeSidebar.style.display = "";
-      recipeList.scrollTo({
-        top: 0,
-        behavior: "instant",
-      });
+function initBackButton(container = document.body) {
+  const backButton = document.createElement("button");
+  backButton.textContent = "Back to recipe list";
+  backButton.addEventListener("click", () => {
+    disableWakeLockAndHide();
+    recipeDetails.style.display = "none";
+    recipeSidebar.style.display = "";
+    recipeList.scrollTo({
+      top: 0,
+      behavior: "instant",
     });
-    controlsRow.appendChild(backButton);
-  }
-  initWakeLockToggle(controlsRow);
-  recipeDetails.appendChild(controlsRow);
+  });
+  container.appendChild(backButton);
+}
+
+function writeRecipeHeader(recipe, container = document.body) {
   const recipeTitle = document.createElement("h1");
   recipeTitle.textContent = recipe.title;
-  recipeDetails.appendChild(recipeTitle);
+  container.appendChild(recipeTitle);
 
   const recipeInfo = document.createElement("p");
   if (recipe.servings != null) {
     recipeInfo.textContent = `Servings: ${recipe.servings}`;
   }
-  recipeDetails.appendChild(recipeInfo);
+  container.appendChild(recipeInfo);
+}
 
+function writeIngredientsSection(
+  recipe,
+  ingredientIterations,
+  container = document.body,
+) {
   const ingredientHeader = document.createElement("h2");
   ingredientHeader.textContent = "INGREDIENTS";
-  recipeDetails.appendChild(ingredientHeader);
+  container.appendChild(ingredientHeader);
 
-  const iterations = recipe.iterations;
-  const ingredientIterations = iterations.filter(
-    (iteration) => iteration.type === "ingredient",
-  );
-  const instructionIterations = iterations.filter(
-    (iteration) => iteration.type == "instruction",
-  );
+  const ingredientParagraph = document.createElement("div");
+  const ingredientList = document.createElement("ul");
 
-  const ingredients = createIngredientsElement(
-    document,
-    recipe.ingredients,
-    ingredientIterations,
-  );
-  recipeDetails.appendChild(ingredients);
+  for (const ingredient of recipe.ingredients) {
+    const allMatches = ingredientIterations.filter(
+      (item) => item.baseItem === ingredient,
+    );
 
+    writeIngredient(ingredient, allMatches, ingredientList);
+  }
+  ingredientParagraph.appendChild(ingredientList);
+  container.appendChild(ingredientParagraph);
+}
+
+function matchCount(matches) {
+  return matches.reduce((count, match) => count + match.notes.length, 0);
+}
+
+function writeIngredient(
+  ingredient,
+  ingredientMatches,
+  container = document.body,
+) {
+  const ingredientItem = document.createElement("li");
+  ingredientItem.textContent = ingredient;
+
+  if (ingredientMatches.length > 0) {
+    const ingredientNoteList = document.createElement("ul");
+    ingredientNoteList.classList.add("iteration-notes");
+    console.log(
+      `Found ${matchCount(ingredientMatches)} notes on ${ingredient}`,
+    );
+    for (const match of ingredientMatches) {
+      for (const note of match.notes) {
+        const ingredientNote = document.createElement("li");
+        ingredientNote.textContent = note;
+        ingredientNoteList.appendChild(ingredientNote);
+      }
+    }
+    ingredientItem.appendChild(ingredientNoteList);
+  }
+  container.appendChild(ingredientItem);
+}
+
+function writeInstructionsSection(
+  recipe,
+  instructionIterations,
+  container = document.body,
+) {
   const instructionHeader = document.createElement("h2");
   instructionHeader.textContent = "INSTRUCTIONS";
-  recipeDetails.appendChild(instructionHeader);
+  container.appendChild(instructionHeader);
 
-  const instructions = createInstructionsElement(
-    document,
-    recipe.instructions,
-    instructionIterations,
-  );
-  recipeDetails.appendChild(instructions);
+  const instructionParagraph = document.createElement("div");
+  const instructionList = document.createElement("ol");
 
+  for (const instruction of recipe.instructions) {
+    const allMatches = instructionIterations.filter(
+      (item) => item.baseStep === instruction,
+    );
+    writeInstruction(instruction, allMatches, instructionList);
+  }
+  instructionParagraph.appendChild(instructionList);
+  container.appendChild(instructionParagraph);
+}
+
+function writeInstruction(
+  instruction,
+  instructionMatches,
+  container = document.body,
+) {
+  const strippedInstruction = /^\d/.test(instruction)
+    ? instruction.replace(/^\s*\d+\.\s*/, "")
+    : instruction;
+  const instructionItem = document.createElement("li");
+  instructionItem.textContent = strippedInstruction;
+  if (instructionMatches.length > 0) {
+    const instructionNoteList = document.createElement("ol");
+    instructionNoteList.classList.add("iteration-notes");
+    console.log(
+      `found ${matchCount(instructionMatches)} notes on ${strippedInstruction}`,
+    );
+    for (const match of instructionMatches) {
+      for (const note of match.notes) {
+        const instructionNote = document.createElement("li");
+        instructionNote.textContent = note;
+        instructionNoteList.appendChild(instructionNote);
+      }
+    }
+    instructionItem.appendChild(instructionNoteList);
+  }
+  container.appendChild(instructionItem);
+}
+
+function initOrigURL(recipe, container = document.body) {
   const origURL = document.createElement("a");
   origURL.textContent = "See the original recipe";
   if (recipe.source.url === null) {
@@ -354,76 +419,35 @@ function showRecipe(recipe) {
   recipeDetails.appendChild(origURL);
 }
 
-function matchCount(matches) {
-  return matches.reduce((count, match) => count + match.notes.length, 0);
-}
-
-function createIngredientsElement(document, ingredients, ingredientIterations) {
-  const ingredientParagraph = document.createElement("div");
-  const ingredientList = document.createElement("ul");
-
-  for (const ingredient of ingredients) {
-    const ingredientItem = document.createElement("li");
-    ingredientItem.textContent = ingredient;
-
-    const allMatches = ingredientIterations.filter(
-      (item) => item.baseItem === ingredient,
-    );
-    if (allMatches.length > 0) {
-      const ingredientNoteList = document.createElement("ul");
-      ingredientNoteList.classList.add("iteration-notes");
-      console.log(`Found ${matchCount(allMatches)} notes on ${ingredient}`);
-      for (const match of allMatches) {
-        for (const note of match.notes) {
-          const ingredientNote = document.createElement("li");
-          ingredientNote.textContent = note;
-          ingredientNoteList.appendChild(ingredientNote);
-        }
-      }
-      ingredientItem.appendChild(ingredientNoteList);
-    }
-    ingredientList.appendChild(ingredientItem);
+function showRecipe(recipe) {
+  recipeDetails.style.display = "";
+  recipeDetails.innerHTML = "";
+  recipeDetails.scrollTo({
+    top: 0,
+    behavior: "instant",
+  });
+  const controlsRow = document.createElement("div");
+  controlsRow.className = "controls-row";
+  if (mobileQuery.matches) {
+    recipeSidebar.style.display = "none";
+    initBackButton(controlsRow);
   }
-  ingredientParagraph.appendChild(ingredientList);
-  return ingredientParagraph;
-}
+  initWakeLockToggle(controlsRow);
+  recipeDetails.appendChild(controlsRow);
 
-function createInstructionsElement(
-  document,
-  instructions,
-  instructionIterations,
-) {
-  const instructionParagraph = document.createElement("div");
-  const instructionList = document.createElement("ol");
+  writeRecipeHeader(recipe, recipeDetails);
 
-  for (const instruction of instructions) {
-    const strippedInstruction = /^\d/.test(instruction)
-      ? instruction.replace(/^\s*\d+\.\s*/, "")
-      : instruction;
-    const instructionItem = document.createElement("li");
-    instructionItem.textContent = strippedInstruction;
-    const allMatches = instructionIterations.filter(
-      (item) => item.baseStep === instruction,
-    );
-    if (allMatches.length > 0) {
-      const instructionNoteList = document.createElement("ol");
-      instructionNoteList.classList.add("iteration-notes");
-      console.log(
-        `found ${matchCount(allMatches)} notes on ${strippedInstruction}`,
-      );
-      for (const match of allMatches) {
-        for (const note of match.notes) {
-          const instructionNote = document.createElement("li");
-          instructionNote.textContent = note;
-          instructionNoteList.appendChild(instructionNote);
-        }
-      }
-      instructionItem.appendChild(instructionNoteList);
-    }
-    instructionList.appendChild(instructionItem);
-  }
-  instructionParagraph.appendChild(instructionList);
-  return instructionParagraph;
+  const iterations = recipe.iterations;
+  const ingredientIterations = iterations.filter(
+    (iteration) => iteration.type === "ingredient",
+  );
+  const instructionIterations = iterations.filter(
+    (iteration) => iteration.type == "instruction",
+  );
+
+  writeIngredientsSection(recipe, ingredientIterations, recipeDetails);
+  writeInstructionsSection(recipe, instructionIterations, recipeDetails);
+  initOrigURL(recipe, recipeDetails);
 }
 
 function createFiltersDropdownCallback(field) {
@@ -451,7 +475,7 @@ function createFiltersDropdownCallback(field) {
   searchInput.after(dropdown);
 }
 
-async function main() {
+function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     const hadController = !!navigator.serviceWorker.controller;
     let refreshing = false;
@@ -526,13 +550,9 @@ async function main() {
         });
     });
   }
+}
 
-  recipes = await loadRecipes();
-  recipes.sort((a, b) => a.title.localeCompare(b.title));
-  filteredRecipes = recipes;
-
-  console.log("Loaded recipes: ", recipes.length);
-
+function setupFilters(filterButton) {
   filterButton.addEventListener("click", () => {
     filterButton.style.display = "none";
 
@@ -568,6 +588,18 @@ async function main() {
     });
     searchInput.after(clearFiltersButton);
   });
+}
+
+async function main() {
+  registerServiceWorker();
+
+  recipes = await loadRecipes();
+  recipes.sort((a, b) => a.title.localeCompare(b.title));
+  filteredRecipes = recipes;
+
+  console.log("Loaded recipes: ", recipes.length);
+
+  setupFilters(filterButton);
 
   renderRecipeList(recipes);
   console.timeEnd("App initialization");
