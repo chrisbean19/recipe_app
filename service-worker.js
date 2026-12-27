@@ -1,4 +1,4 @@
-const CACHE_NAME = "my-recipes-cache-v6";
+const CACHE_NAME = "my-recipes-cache-v5";
 const DATA_CACHE_NAME = "my-recipes-data-v1";
 
 const PRECACHE_ASSETS = [
@@ -8,7 +8,6 @@ const PRECACHE_ASSETS = [
   "./app.js",
   "./manifest.json",
   "./icons/icon_192.png",
-  "./icons/cookin-cook.gif",
 ];
 
 const DATA_URLS = ["recipes/recipes.json"];
