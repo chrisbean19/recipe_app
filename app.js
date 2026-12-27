@@ -1,5 +1,5 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.17";
+const APP_VERSION = "1.0.18";
 console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
@@ -345,6 +345,9 @@ function showRecipe(recipe) {
 
   const origURL = document.createElement("a");
   origURL.textContent = "See the original recipe";
+  if (recipe.source.url === null) {
+    origURL.style.display = "none";
+  }
   origURL.href = recipe.source.url;
   origURL.target = "_blank";
   origURL.rel = "noopener noreferrer";
