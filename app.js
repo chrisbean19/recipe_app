@@ -1,8 +1,10 @@
 console.time("App initialization");
-const APP_VERSION = "1.0.15";
+const APP_VERSION = "1.0.16";
 console.log("APP STARTED:", APP_VERSION);
 
 const app = document.getElementById("app");
+const updateBanner = document.getElementById("update-banner");
+const updateButton = document.getElementById("update-button");
 const recipeSidebar = document.getElementById("recipe-sidebar");
 const recipeList = document.getElementById("recipe-list");
 const recipeDetails = document.getElementById("recipe-details");
@@ -440,6 +442,9 @@ async function main() {
   if ("serviceWorker" in navigator) {
     const hadController = !!navigator.serviceWorker.controller;
     let refreshing = false;
+    let waitingWorker = null;
+
+    // Reload when the new worker takes control
     navigator.serviceWorker.addEventListener("controllerchange", () => {
       if (refreshing || !hadController) return;
 
@@ -448,54 +453,60 @@ async function main() {
         `Controller changed in app version ${APP_VERSION}. Reloading...`,
       );
       window.location.reload();
-      // const updateBanner = document.getElementById("update-banner");
-
-      // updateBanner.style.display = "block";
     });
+
+    // Activate the update when the user presses the button
+    updateButton.addEventListener("click", () => {
+      if (waitingWorker) {
+        waitingWorker.postMessage({ type: "SKIP_WAITING" });
+      }
+    });
+
     window.addEventListener("load", () => {
       navigator.serviceWorker
         .register("./service-worker.js")
         .then(async (registration) => {
           console.log("Service worker registered:", registration.scope);
 
+          function showUpdateNotification() {
+            if (registration.waiting && navigation.serviceWorker.controller) {
+              waitingWorker = registration.waiting;
+              updateBanner.hidden = false;
+
+              console.log("New version ready to install");
+            }
+          }
+
+          // Check for an update that is already waiting
+          showUpdateNotification();
+
+          // Detect newly downloaded updates
           registration.addEventListener("updatefound", () => {
-            const startTime = performance.now();
+            const newWorker = registration.installing;
+
+            if (!newWorker) return;
 
             console.log("Service worker update found");
-
-            const newWorker = registration.installing;
 
             newWorker.addEventListener("statechange", () => {
               console.log("Service worker state:", newWorker.state);
 
-              if (newWorker.state === "activated") {
-                console.log(
-                  "Service worker update duration:",
-                  performance.now() - startTime,
-                  "ms",
-                );
+              if (newWorker.state === "installed") {
+                showUpdateNotification();
               }
             });
           });
 
+          // Explicitly check for updates
           console.time("Service worker update check");
-
           await registration.update();
-
           console.timeEnd("Service worker update check");
+        })
+        .catch((error) => {
+          console.error("Service worker registration failed: ", error);
         });
     });
   }
-
-  //   const updateBanner = document.createElement("div");
-  //   updateBanner.classList.add("update");
-  //   updateBanner.id = "update-banner";
-  //   updateBanner.textContent = "A new version of Recipe Book is available.";
-  //   const updateButton = document.createElement("button");
-  //   updateButton.textContent = "Refresh to update";
-  //   updateButton.addEventListener("click", () => {
-  //     window.location.reload();
-  //   });
 
   recipes = await loadRecipes();
   recipes.sort((a, b) => a.title.localeCompare(b.title));

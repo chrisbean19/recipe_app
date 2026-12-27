@@ -8,6 +8,35 @@ body {
   height: 100vh;
 }
 
+#update-banner {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 30px);
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 12px 20px;
+  background-color: #333;
+  color: white;
+  border-radius: 8px;
+  z-index: 1000;
+}
+
+#update-banner[hidden] {
+  display: none;
+}
+
+#update-button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
 #recipe-sidebar {
   width: 300px;
   display: flex;
